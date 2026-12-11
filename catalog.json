@@ -1,0 +1,391 @@
+﻿{
+    "updatedAt":  "2026-12-12T02:20:30Z",
+    "schemaVersion":  1,
+    "apps":  [
+                 {
+                     "id":  "arccraft_hub",
+                     "category":  "hub",
+                     "releaseNotes":  "ArcCraft Suite v1.0.0 — 12 Neo-Brutalist cross-platform PC \u0026 Android apps + Hub updater.",
+                     "downloads":  {
+                                       "android":  {
+                                                       "sizeBytes":  22181274,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/arccraft_hub-v1.0.0-android-arm64.apk",
+                                                       "sha256":  "8f7d7b8d3570281402ed4a946f9c9e9ba2a162cc3c41f5d7b6610942fd25e4dc"
+                                                   },
+                                       "androidArm64":  {
+                                                            "sizeBytes":  22181274,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/arccraft_hub-v1.0.0-android-arm64.apk",
+                                                            "sha256":  "8f7d7b8d3570281402ed4a946f9c9e9ba2a162cc3c41f5d7b6610942fd25e4dc"
+                                                        },
+                                       "windows":  {
+                                                       "sizeBytes":  12225608,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/arccraft_hub-v1.0.0-windows-x64.zip",
+                                                       "sha256":  "2236e5ab700aff6b761a55e19684a9a3fc9f9bd972a681e2b15526a67b67ddc5"
+                                                   }
+                                   },
+                     "buildNumber":  1,
+                     "accentColor":  "#C6F91F",
+                     "name":  "ArcCraft Hub",
+                     "tagline":  "Install, launch \u0026 update the entire ArcCraft suite",
+                     "description":  "Your Neo-Brutalist command center for discovering, installing, launching, and updating every ArcCraft app on Windows PC and Android with SHA-256 verification.",
+                     "version":  "1.0.0",
+                     "updatedAt":  "2026-12-12T02:20:05Z",
+                     "icon":  "hub",
+                     "androidPackage":  "com.arccraft.hub",
+                     "windowsExe":  "arccraft_hub.exe"
+                 },
+                 {
+                     "id":  "pulsewire",
+                     "category":  "news",
+                     "releaseNotes":  "ArcCraft Suite v1.0.0 — 12 Neo-Brutalist cross-platform PC \u0026 Android apps + Hub updater.",
+                     "downloads":  {
+                                       "android":  {
+                                                       "sizeBytes":  22547218,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/pulsewire-v1.0.0-android-arm64.apk",
+                                                       "sha256":  "a18a9418dbd7de68cb84634ac69578a6a8dafff94ad19a720904960ba6997df2"
+                                                   },
+                                       "androidArm64":  {
+                                                            "sizeBytes":  22547218,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/pulsewire-v1.0.0-android-arm64.apk",
+                                                            "sha256":  "a18a9418dbd7de68cb84634ac69578a6a8dafff94ad19a720904960ba6997df2"
+                                                        },
+                                       "windows":  {
+                                                       "sizeBytes":  12135449,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/pulsewire-v1.0.0-windows-x64.zip",
+                                                       "sha256":  "9602352dc8fec202fe63f04b4e442d6aeb793fd3a72a1ba448182814c957c17e"
+                                                   }
+                                   },
+                     "buildNumber":  1,
+                     "accentColor":  "#FF4D2E",
+                     "name":  "PulseWire",
+                     "tagline":  "Real-time breaking news terminal \u0026 live wire",
+                     "description":  "Bloomberg-style live breaking-news stream combining Bluesky Jetstream WebSockets, live global RSS wires, GDELT global pulses, story clustering, and instant keyword alerts.",
+                     "version":  "1.0.0",
+                     "updatedAt":  "2026-12-12T02:20:07Z",
+                     "icon":  "bolt",
+                     "androidPackage":  "com.arccraft.pulsewire",
+                     "windowsExe":  "pulsewire.exe"
+                 },
+                 {
+                     "id":  "signalfeed",
+                     "category":  "news",
+                     "releaseNotes":  "ArcCraft Suite v1.0.0 — 12 Neo-Brutalist cross-platform PC \u0026 Android apps + Hub updater.",
+                     "downloads":  {
+                                       "android":  {
+                                                       "sizeBytes":  22726692,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/signalfeed-v1.0.0-android-arm64.apk",
+                                                       "sha256":  "9b8adcff959396e72cc886012f4a0bd8a592ff9f18dfc6222383d0839a182a0f"
+                                                   },
+                                       "androidArm64":  {
+                                                            "sizeBytes":  22726692,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/signalfeed-v1.0.0-android-arm64.apk",
+                                                            "sha256":  "9b8adcff959396e72cc886012f4a0bd8a592ff9f18dfc6222383d0839a182a0f"
+                                                        },
+                                       "windows":  {
+                                                       "sizeBytes":  12343830,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/signalfeed-v1.0.0-windows-x64.zip",
+                                                       "sha256":  "820af9d7fb9c97889c2cfa782a5316ab62cf76329f4dca37889e7b4bacf8c1ae"
+                                                   }
+                                   },
+                     "buildNumber":  1,
+                     "accentColor":  "#FFE500",
+                     "name":  "SignalFeed",
+                     "tagline":  "Offline-first RSS, YouTube \u0026 creator reader",
+                     "description":  "Zero-algorithm chronological reader for RSS feeds, YouTube channels, and tech blogs with OPML import/export, clean distraction-free article extraction, and swipe triage.",
+                     "version":  "1.0.0",
+                     "updatedAt":  "2026-12-12T02:20:10Z",
+                     "icon":  "rss",
+                     "androidPackage":  "com.arccraft.signalfeed",
+                     "windowsExe":  "signalfeed.exe"
+                 },
+                 {
+                     "id":  "eventradar",
+                     "category":  "news",
+                     "releaseNotes":  "ArcCraft Suite v1.0.0 — 12 Neo-Brutalist cross-platform PC \u0026 Android apps + Hub updater.",
+                     "downloads":  {
+                                       "android":  {
+                                                       "sizeBytes":  21774986,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/eventradar-v1.0.0-android-arm64.apk",
+                                                       "sha256":  "6a4f23a316fa6a818358f73968e8f64d8e172ae17c2b50cd3eccde11c727f114"
+                                                   },
+                                       "androidArm64":  {
+                                                            "sizeBytes":  21774986,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/eventradar-v1.0.0-android-arm64.apk",
+                                                            "sha256":  "6a4f23a316fa6a818358f73968e8f64d8e172ae17c2b50cd3eccde11c727f114"
+                                                        },
+                                       "windows":  {
+                                                       "sizeBytes":  11776033,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/eventradar-v1.0.0-windows-x64.zip",
+                                                       "sha256":  "ffc50246fe36fb4f8c94ac7172c2c78ae7db5bfd26bb2f8d17d0901a02dc5575"
+                                                   }
+                                   },
+                     "buildNumber":  1,
+                     "accentColor":  "#2EE6A6",
+                     "name":  "EventRadar",
+                     "tagline":  "Live countdowns, real-time markets \u0026 event timelines",
+                     "description":  "Track global tech keynotes, space launches, and live crypto/market WebSocket tickers with synchronized event timelines, price alerts, and custom countdown boards.",
+                     "version":  "1.0.0",
+                     "updatedAt":  "2026-12-12T02:20:12Z",
+                     "icon":  "radar",
+                     "androidPackage":  "com.arccraft.eventradar",
+                     "windowsExe":  "eventradar.exe"
+                 },
+                 {
+                     "id":  "devpulse",
+                     "category":  "tech",
+                     "releaseNotes":  "ArcCraft Suite v1.0.0 — 12 Neo-Brutalist cross-platform PC \u0026 Android apps + Hub updater.",
+                     "downloads":  {
+                                       "android":  {
+                                                       "sizeBytes":  21166562,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/devpulse-v1.0.0-android-arm64.apk",
+                                                       "sha256":  "fad6351c7582a7146766a2efabf8dd69864b3d3e734b8565128aba52ed1707d6"
+                                                   },
+                                       "androidArm64":  {
+                                                            "sizeBytes":  21166562,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/devpulse-v1.0.0-android-arm64.apk",
+                                                            "sha256":  "fad6351c7582a7146766a2efabf8dd69864b3d3e734b8565128aba52ed1707d6"
+                                                        },
+                                       "windows":  {
+                                                       "sizeBytes":  11589781,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/devpulse-v1.0.0-windows-x64.zip",
+                                                       "sha256":  "70423c2e3eed44f4f5054ac44b3e787681ae18ec69052d1f2c842745608646b7"
+                                                   }
+                                   },
+                     "buildNumber":  1,
+                     "accentColor":  "#3B82F6",
+                     "name":  "DevPulse",
+                     "tagline":  "Unified tech radar: HN, GitHub, Lobsters \u0026 ArXiv",
+                     "description":  "One blazing-fast tech feed uniting Hacker News live stories \u0026 nested comments, GitHub Trending repos, Lobste.rs, Hugging Face Daily Papers, and ArXiv CS preprints.",
+                     "version":  "1.0.0",
+                     "updatedAt":  "2026-12-12T02:20:14Z",
+                     "icon":  "terminal",
+                     "androidPackage":  "com.arccraft.devpulse",
+                     "windowsExe":  "devpulse.exe"
+                 },
+                 {
+                     "id":  "localdrop",
+                     "category":  "tech",
+                     "releaseNotes":  "ArcCraft Suite v1.0.0 — 12 Neo-Brutalist cross-platform PC \u0026 Android apps + Hub updater.",
+                     "downloads":  {
+                                       "android":  {
+                                                       "sizeBytes":  21960433,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/localdrop-v1.0.0-android-arm64.apk",
+                                                       "sha256":  "794f1401222c8ec7e72d3b44a1e8a41410db3e3050a45714c8509adf99271012"
+                                                   },
+                                       "androidArm64":  {
+                                                            "sizeBytes":  21960433,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/localdrop-v1.0.0-android-arm64.apk",
+                                                            "sha256":  "794f1401222c8ec7e72d3b44a1e8a41410db3e3050a45714c8509adf99271012"
+                                                        },
+                                       "windows":  {
+                                                       "sizeBytes":  11966224,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/localdrop-v1.0.0-windows-x64.zip",
+                                                       "sha256":  "75d9dc750ed1c0d4e898f2526d732d8629962fcc88ad54025f620ad69b9b20fa"
+                                                   }
+                                   },
+                     "buildNumber":  1,
+                     "accentColor":  "#00D1FF",
+                     "name":  "LocalDrop",
+                     "tagline":  "Instant LAN file, link \u0026 clipboard sharing (PC \u003c-\u003e Phone)",
+                     "description":  "Zero-cloud peer-to-peer transfer over local Wi-Fi with automatic UDP beacon discovery, QR/IP manual pairing, PIN security, streaming file uploads, and live clipboard sync.",
+                     "version":  "1.0.0",
+                     "updatedAt":  "2026-12-12T02:20:17Z",
+                     "icon":  "swap",
+                     "androidPackage":  "com.arccraft.localdrop",
+                     "windowsExe":  "localdrop.exe"
+                 },
+                 {
+                     "id":  "speclab",
+                     "category":  "tech",
+                     "releaseNotes":  "ArcCraft Suite v1.0.0 — 12 Neo-Brutalist cross-platform PC \u0026 Android apps + Hub updater.",
+                     "downloads":  {
+                                       "android":  {
+                                                       "sizeBytes":  21475865,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/speclab-v1.0.0-android-arm64.apk",
+                                                       "sha256":  "b5a140ff0ab585017ae3d0b9519c9071e7f74c3c2209540c574574d722bafe2e"
+                                                   },
+                                       "androidArm64":  {
+                                                            "sizeBytes":  21475865,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/speclab-v1.0.0-android-arm64.apk",
+                                                            "sha256":  "b5a140ff0ab585017ae3d0b9519c9071e7f74c3c2209540c574574d722bafe2e"
+                                                        },
+                                       "windows":  {
+                                                       "sizeBytes":  11721679,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/speclab-v1.0.0-windows-x64.zip",
+                                                       "sha256":  "3c5cb36ed656b6840e0017b7e2abf0ca2f0fc3367ce56da421a3298db10cf11f"
+                                                   }
+                                   },
+                     "buildNumber":  1,
+                     "accentColor":  "#FF8A00",
+                     "name":  "SpecLab",
+                     "tagline":  "Hardware \u0026 tech comparator with benchmark charts",
+                     "description":  "Compare CPUs, GPUs, phones, and laptops side-by-side with curated 2024-2026 benchmark scores, performance-per-dollar metrics, custom entries, and live GitHub catalog sync.",
+                     "version":  "1.0.0",
+                     "updatedAt":  "2026-12-12T02:20:19Z",
+                     "icon":  "memory",
+                     "androidPackage":  "com.arccraft.speclab",
+                     "windowsExe":  "speclab.exe"
+                 },
+                 {
+                     "id":  "wikirabbit",
+                     "category":  "learning",
+                     "releaseNotes":  "ArcCraft Suite v1.0.0 — 12 Neo-Brutalist cross-platform PC \u0026 Android apps + Hub updater.",
+                     "downloads":  {
+                                       "android":  {
+                                                       "sizeBytes":  21768102,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/wikirabbit-v1.0.0-android-arm64.apk",
+                                                       "sha256":  "38881fccb7e3376c6b7cec70bd6bccdd393dce68d3426721785b413e18459fd8"
+                                                   },
+                                       "androidArm64":  {
+                                                            "sizeBytes":  21768102,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/wikirabbit-v1.0.0-android-arm64.apk",
+                                                            "sha256":  "38881fccb7e3376c6b7cec70bd6bccdd393dce68d3426721785b413e18459fd8"
+                                                        },
+                                       "windows":  {
+                                                       "sizeBytes":  11766813,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/wikirabbit-v1.0.0-windows-x64.zip",
+                                                       "sha256":  "f89a35e4509286e59aae5c4f69619eeb13295f1c8425cb0abe36c59756edaf27"
+                                                   }
+                                   },
+                     "buildNumber":  1,
+                     "accentColor":  "#A855F7",
+                     "name":  "WikiRabbit",
+                     "tagline":  "Visual Wikipedia knowledge graph \u0026 mastery explorer",
+                     "description":  "Turn Wikipedia into an interactive zoomable force-directed constellation. Hop across connected ideas, read crisp distilled cards, track explored nodes, and pass 3-question recall quizzes.",
+                     "version":  "1.0.0",
+                     "updatedAt":  "2026-12-12T02:20:21Z",
+                     "icon":  "hub_graph",
+                     "androidPackage":  "com.arccraft.wikirabbit",
+                     "windowsExe":  "wikirabbit.exe"
+                 },
+                 {
+                     "id":  "logicgrid",
+                     "category":  "games",
+                     "releaseNotes":  "ArcCraft Suite v1.0.0 — 12 Neo-Brutalist cross-platform PC \u0026 Android apps + Hub updater.",
+                     "downloads":  {
+                                       "android":  {
+                                                       "sizeBytes":  19905105,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/logicgrid-v1.0.0-android-arm64.apk",
+                                                       "sha256":  "684609d0a26186ee88d8a7accec8839e63e2fc5bf81c5e4473954377f2961337"
+                                                   },
+                                       "androidArm64":  {
+                                                            "sizeBytes":  19905105,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/logicgrid-v1.0.0-android-arm64.apk",
+                                                            "sha256":  "684609d0a26186ee88d8a7accec8839e63e2fc5bf81c5e4473954377f2961337"
+                                                        },
+                                       "windows":  {
+                                                       "sizeBytes":  11114546,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/logicgrid-v1.0.0-windows-x64.zip",
+                                                       "sha256":  "d29a99f88622a49e9f6512ee71f4a6c695889bdfacfd7f26914b0a2c388a2822"
+                                                   }
+                                   },
+                     "buildNumber":  1,
+                     "accentColor":  "#FF3B9A",
+                     "name":  "LogicGrid",
+                     "tagline":  "5 daily \u0026 infinite Neo-Brutalist brain puzzles",
+                     "description":  "Zero-ad tactile puzzle arcade featuring daily-seeded \u0026 infinite Tech-dle, Nonogram, Pipes, Takuzu, and Mini-Mines with streaks, timers, hints, and haptics.",
+                     "version":  "1.0.0",
+                     "updatedAt":  "2026-12-12T02:20:23Z",
+                     "icon":  "grid",
+                     "androidPackage":  "com.arccraft.logicgrid",
+                     "windowsExe":  "logicgrid.exe"
+                 },
+                 {
+                     "id":  "pocketsurvivors",
+                     "category":  "games",
+                     "releaseNotes":  "ArcCraft Suite v1.0.0 — 12 Neo-Brutalist cross-platform PC \u0026 Android apps + Hub updater.",
+                     "downloads":  {
+                                       "android":  {
+                                                       "sizeBytes":  19782609,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/pocketsurvivors-v1.0.0-android-arm64.apk",
+                                                       "sha256":  "131dc2c8e583930667b2609a0b75eb03456b74f131efea72b5c0a600a1991d82"
+                                                   },
+                                       "androidArm64":  {
+                                                            "sizeBytes":  19782609,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/pocketsurvivors-v1.0.0-android-arm64.apk",
+                                                            "sha256":  "131dc2c8e583930667b2609a0b75eb03456b74f131efea72b5c0a600a1991d82"
+                                                        },
+                                       "windows":  {
+                                                       "sizeBytes":  11055972,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/pocketsurvivors-v1.0.0-windows-x64.zip",
+                                                       "sha256":  "45ba77b6597befea65877a1c5f04d8fcd0ce72190eafc6da99e1224369237378"
+                                                   }
+                                   },
+                     "buildNumber":  1,
+                     "accentColor":  "#FF2A5F",
+                     "name":  "Pocket Survivors",
+                     "tagline":  "60fps Neo-Brutalist 2D arena action roguelite",
+                     "description":  "Fast arena survival with 6 auto-weapons, synergies, XP magnet gems, 3-card level-up upgrades, boss waves, meta-upgrades, WASD on PC, and a smooth one-thumb joystick on Mobile.",
+                     "version":  "1.0.0",
+                     "updatedAt":  "2026-12-12T02:20:26Z",
+                     "icon":  "survivors",
+                     "androidPackage":  "com.arccraft.pocketsurvivors",
+                     "windowsExe":  "pocketsurvivors.exe"
+                 },
+                 {
+                     "id":  "hexforge",
+                     "category":  "games",
+                     "releaseNotes":  "ArcCraft Suite v1.0.0 — 12 Neo-Brutalist cross-platform PC \u0026 Android apps + Hub updater.",
+                     "downloads":  {
+                                       "android":  {
+                                                       "sizeBytes":  19835881,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/hexforge-v1.0.0-android-arm64.apk",
+                                                       "sha256":  "00a6f1a1400a6ef64c21c9575a65838fdd98858ff7c1660b0d3f4cd151f23c31"
+                                                   },
+                                       "androidArm64":  {
+                                                            "sizeBytes":  19835881,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/hexforge-v1.0.0-android-arm64.apk",
+                                                            "sha256":  "00a6f1a1400a6ef64c21c9575a65838fdd98858ff7c1660b0d3f4cd151f23c31"
+                                                        },
+                                       "windows":  {
+                                                       "sizeBytes":  11059666,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/hexforge-v1.0.0-windows-x64.zip",
+                                                       "sha256":  "7d514c3388e84dc1bfbd046f289adf422cae0f0ded391864d1c172e861a54933"
+                                                   }
+                                   },
+                     "buildNumber":  1,
+                     "accentColor":  "#10E584",
+                     "name":  "HexForge",
+                     "tagline":  "Turn-based procedural hex strategy \u0026 tactics",
+                     "description":  "Minimalist hex-grid conquest with procedural island maps, fog of war, town economy, 5 tactical unit classes, competent AI opponent, and a Daily Tactical Challenge.",
+                     "version":  "1.0.0",
+                     "updatedAt":  "2026-12-12T02:20:28Z",
+                     "icon":  "hexagon",
+                     "androidPackage":  "com.arccraft.hexforge",
+                     "windowsExe":  "hexforge.exe"
+                 },
+                 {
+                     "id":  "brainstream",
+                     "category":  "hybrid",
+                     "releaseNotes":  "ArcCraft Suite v1.0.0 — 12 Neo-Brutalist cross-platform PC \u0026 Android apps + Hub updater.",
+                     "downloads":  {
+                                       "android":  {
+                                                       "sizeBytes":  22220586,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/brainstream-v1.0.0-android-arm64.apk",
+                                                       "sha256":  "ef74a434d3fce41a2588eb33556693a01418801a415ca4eda9eca65054df4cf8"
+                                                   },
+                                       "androidArm64":  {
+                                                            "sizeBytes":  22220586,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/brainstream-v1.0.0-android-arm64.apk",
+                                                            "sha256":  "ef74a434d3fce41a2588eb33556693a01418801a415ca4eda9eca65054df4cf8"
+                                                        },
+                                       "windows":  {
+                                                       "sizeBytes":  12020364,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v1.0.0/brainstream-v1.0.0-windows-x64.zip",
+                                                       "sha256":  "5da7c00ef82af7e3112ed80f20150d87ca679340e3fb42e74c95ca6e88f0ebd6"
+                                                   }
+                                   },
+                     "buildNumber":  1,
+                     "accentColor":  "#FFC700",
+                     "name":  "BrainStream",
+                     "tagline":  "Anti-doomscroll 4-step daily ritual",
+                     "description":  "Replace endless feeds with a crisp finite daily routine: 5 live headlines -\u003e 1 bite-sized tech concept -\u003e 5 FSRS spaced-repetition flashcards -\u003e 1 daily puzzle -\u003e Done for today!",
+                     "version":  "1.0.0",
+                     "updatedAt":  "2026-12-12T02:20:30Z",
+                     "icon":  "brain",
+                     "androidPackage":  "com.arccraft.brainstream",
+                     "windowsExe":  "brainstream.exe"
+                 }
+             ],
+    "releaseTag":  "v1.0.0"
+}
