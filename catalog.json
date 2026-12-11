@@ -1,5 +1,5 @@
 ﻿{
-    "updatedAt":  "2026-12-12T02:20:30Z",
+    "updatedAt":  "2026-12-12T02:21:19Z",
     "schemaVersion":  1,
     "apps":  [
                  {
@@ -29,7 +29,7 @@
                      "tagline":  "Install, launch \u0026 update the entire ArcCraft suite",
                      "description":  "Your Neo-Brutalist command center for discovering, installing, launching, and updating every ArcCraft app on Windows PC and Android with SHA-256 verification.",
                      "version":  "1.0.0",
-                     "updatedAt":  "2026-12-12T02:20:05Z",
+                     "updatedAt":  "2026-12-12T02:20:55Z",
                      "icon":  "hub",
                      "androidPackage":  "com.arccraft.hub",
                      "windowsExe":  "arccraft_hub.exe"
@@ -61,7 +61,7 @@
                      "tagline":  "Real-time breaking news terminal \u0026 live wire",
                      "description":  "Bloomberg-style live breaking-news stream combining Bluesky Jetstream WebSockets, live global RSS wires, GDELT global pulses, story clustering, and instant keyword alerts.",
                      "version":  "1.0.0",
-                     "updatedAt":  "2026-12-12T02:20:07Z",
+                     "updatedAt":  "2026-12-12T02:20:57Z",
                      "icon":  "bolt",
                      "androidPackage":  "com.arccraft.pulsewire",
                      "windowsExe":  "pulsewire.exe"
@@ -93,7 +93,7 @@
                      "tagline":  "Offline-first RSS, YouTube \u0026 creator reader",
                      "description":  "Zero-algorithm chronological reader for RSS feeds, YouTube channels, and tech blogs with OPML import/export, clean distraction-free article extraction, and swipe triage.",
                      "version":  "1.0.0",
-                     "updatedAt":  "2026-12-12T02:20:10Z",
+                     "updatedAt":  "2026-12-12T02:20:59Z",
                      "icon":  "rss",
                      "androidPackage":  "com.arccraft.signalfeed",
                      "windowsExe":  "signalfeed.exe"
@@ -125,7 +125,7 @@
                      "tagline":  "Live countdowns, real-time markets \u0026 event timelines",
                      "description":  "Track global tech keynotes, space launches, and live crypto/market WebSocket tickers with synchronized event timelines, price alerts, and custom countdown boards.",
                      "version":  "1.0.0",
-                     "updatedAt":  "2026-12-12T02:20:12Z",
+                     "updatedAt":  "2026-12-12T02:21:02Z",
                      "icon":  "radar",
                      "androidPackage":  "com.arccraft.eventradar",
                      "windowsExe":  "eventradar.exe"
@@ -157,7 +157,7 @@
                      "tagline":  "Unified tech radar: HN, GitHub, Lobsters \u0026 ArXiv",
                      "description":  "One blazing-fast tech feed uniting Hacker News live stories \u0026 nested comments, GitHub Trending repos, Lobste.rs, Hugging Face Daily Papers, and ArXiv CS preprints.",
                      "version":  "1.0.0",
-                     "updatedAt":  "2026-12-12T02:20:14Z",
+                     "updatedAt":  "2026-12-12T02:21:04Z",
                      "icon":  "terminal",
                      "androidPackage":  "com.arccraft.devpulse",
                      "windowsExe":  "devpulse.exe"
@@ -189,7 +189,7 @@
                      "tagline":  "Instant LAN file, link \u0026 clipboard sharing (PC \u003c-\u003e Phone)",
                      "description":  "Zero-cloud peer-to-peer transfer over local Wi-Fi with automatic UDP beacon discovery, QR/IP manual pairing, PIN security, streaming file uploads, and live clipboard sync.",
                      "version":  "1.0.0",
-                     "updatedAt":  "2026-12-12T02:20:17Z",
+                     "updatedAt":  "2026-12-12T02:21:06Z",
                      "icon":  "swap",
                      "androidPackage":  "com.arccraft.localdrop",
                      "windowsExe":  "localdrop.exe"
@@ -221,7 +221,7 @@
                      "tagline":  "Hardware \u0026 tech comparator with benchmark charts",
                      "description":  "Compare CPUs, GPUs, phones, and laptops side-by-side with curated 2024-2026 benchmark scores, performance-per-dollar metrics, custom entries, and live GitHub catalog sync.",
                      "version":  "1.0.0",
-                     "updatedAt":  "2026-12-12T02:20:19Z",
+                     "updatedAt":  "2026-12-12T02:21:08Z",
                      "icon":  "memory",
                      "androidPackage":  "com.arccraft.speclab",
                      "windowsExe":  "speclab.exe"
@@ -253,7 +253,7 @@
                      "tagline":  "Visual Wikipedia knowledge graph \u0026 mastery explorer",
                      "description":  "Turn Wikipedia into an interactive zoomable force-directed constellation. Hop across connected ideas, read crisp distilled cards, track explored nodes, and pass 3-question recall quizzes.",
                      "version":  "1.0.0",
-                     "updatedAt":  "2026-12-12T02:20:21Z",
+                     "updatedAt":  "2026-12-12T02:21:11Z",
                      "icon":  "hub_graph",
                      "androidPackage":  "com.arccraft.wikirabbit",
                      "windowsExe":  "wikirabbit.exe"
@@ -285,7 +285,7 @@
                      "tagline":  "5 daily \u0026 infinite Neo-Brutalist brain puzzles",
                      "description":  "Zero-ad tactile puzzle arcade featuring daily-seeded \u0026 infinite Tech-dle, Nonogram, Pipes, Takuzu, and Mini-Mines with streaks, timers, hints, and haptics.",
                      "version":  "1.0.0",
-                     "updatedAt":  "2026-12-12T02:20:23Z",
+                     "updatedAt":  "2026-12-12T02:21:13Z",
                      "icon":  "grid",
                      "androidPackage":  "com.arccraft.logicgrid",
                      "windowsExe":  "logicgrid.exe"
@@ -317,7 +317,7 @@
                      "tagline":  "60fps Neo-Brutalist 2D arena action roguelite",
                      "description":  "Fast arena survival with 6 auto-weapons, synergies, XP magnet gems, 3-card level-up upgrades, boss waves, meta-upgrades, WASD on PC, and a smooth one-thumb joystick on Mobile.",
                      "version":  "1.0.0",
-                     "updatedAt":  "2026-12-12T02:20:26Z",
+                     "updatedAt":  "2026-12-12T02:21:15Z",
                      "icon":  "survivors",
                      "androidPackage":  "com.arccraft.pocketsurvivors",
                      "windowsExe":  "pocketsurvivors.exe"
@@ -349,7 +349,7 @@
                      "tagline":  "Turn-based procedural hex strategy \u0026 tactics",
                      "description":  "Minimalist hex-grid conquest with procedural island maps, fog of war, town economy, 5 tactical unit classes, competent AI opponent, and a Daily Tactical Challenge.",
                      "version":  "1.0.0",
-                     "updatedAt":  "2026-12-12T02:20:28Z",
+                     "updatedAt":  "2026-12-12T02:21:17Z",
                      "icon":  "hexagon",
                      "androidPackage":  "com.arccraft.hexforge",
                      "windowsExe":  "hexforge.exe"
@@ -381,7 +381,7 @@
                      "tagline":  "Anti-doomscroll 4-step daily ritual",
                      "description":  "Replace endless feeds with a crisp finite daily routine: 5 live headlines -\u003e 1 bite-sized tech concept -\u003e 5 FSRS spaced-repetition flashcards -\u003e 1 daily puzzle -\u003e Done for today!",
                      "version":  "1.0.0",
-                     "updatedAt":  "2026-12-12T02:20:30Z",
+                     "updatedAt":  "2026-12-12T02:21:19Z",
                      "icon":  "brain",
                      "androidPackage":  "com.arccraft.brainstream",
                      "windowsExe":  "brainstream.exe"
