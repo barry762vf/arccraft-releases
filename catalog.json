@@ -1,5 +1,5 @@
 {
-    "updatedAt":  "2026-12-12T17:36:01Z",
+    "updatedAt":  "2026-12-13T02:29:35Z",
     "schemaVersion":  2,
     "apps":  [
                  {
@@ -123,30 +123,30 @@
                      "accentColor":  "#F59E0B"
                  },
                  {
-                     "buildNumber":  3,
+                     "buildNumber":  4,
                      "id":  "wikirabbit",
                      "windowsExe":  "wikirabbit.exe",
-                     "version":  "2.1.0",
+                     "version":  "2.2.0",
                      "category":  "learning",
                      "androidPackage":  "com.arccraft.wikirabbit",
                      "name":  "Arc Atlas",
-                     "updatedAt":  "2026-12-12T17:36:01Z",
-                     "releaseNotes":  "Arc Atlas v2.1 — Multi-source knowledge fusion (8 open APIs beyond Wikipedia, smart synonym \u0026 EN/AR resolution for queries like dual turbo), personalized Picked For You recommendation engine, 8 illustrated Portal Doors, Easy/Balanced/Deep reading modes, zoomable diagram lightbox \u0026 animated constellation map.",
+                     "updatedAt":  "2026-12-13T02:29:35Z",
+                     "releaseNotes":  "Arc Atlas v2.2 — Complete visual \u0026 reading overhaul: bespoke Nano Banana obsidian observatory Hero \u0026 8 custom 3D-tilt Portal Doors, zero-jump floating glass search \u0026 global Ctrl+K Spotlight modal, tactile spring-scale buttons, magazine-grade ergonomic reading column with sticky Reading Companion Rail \u0026 clickable Table of Contents, interactive 30-Second Story Card Deck, glowing Vertical Timeline \u0026 multi-source fusion.",
                      "downloads":  {
                                        "android":  {
-                                                       "sizeBytes":  23638279,
-                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.1.0/wikirabbit-v2.1.0-android-arm64.apk",
-                                                       "sha256":  "59c2df283e294b10480e0abf98e3ed6bc37f4ebf2a626669891d489a8593af4a"
+                                                       "sizeBytes":  23892111,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.2.0/wikirabbit-v2.2.0-android-arm64.apk",
+                                                       "sha256":  "fcfbdfb09061c3d4a1b7742e334be115b8a0e1391c396d6ca0cc28fda15f41d1"
                                                    },
                                        "androidArm64":  {
-                                                            "sizeBytes":  23638279,
-                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.1.0/wikirabbit-v2.1.0-android-arm64.apk",
-                                                            "sha256":  "59c2df283e294b10480e0abf98e3ed6bc37f4ebf2a626669891d489a8593af4a"
+                                                            "sizeBytes":  23892111,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.2.0/wikirabbit-v2.2.0-android-arm64.apk",
+                                                            "sha256":  "fcfbdfb09061c3d4a1b7742e334be115b8a0e1391c396d6ca0cc28fda15f41d1"
                                                         },
                                        "windows":  {
-                                                       "sizeBytes":  13250904,
-                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.1.0/wikirabbit-v2.1.0-windows-x64.zip",
-                                                       "sha256":  "b4ff07e5d42294118b809f6d873a2f3abb5abb16de7dd477fb80bfc100ca29e2"
+                                                       "sizeBytes":  13471235,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.2.0/wikirabbit-v2.2.0-windows-x64.zip",
+                                                       "sha256":  "958ffaa7d8be7981ead378c30aa623b289025776980b0f7b04210bed37a17d6e"
                                                    }
                                    },
                      "tagline":  "Multi-source visual learning, Picked For You feed, 8 portals \u0026 offline packs",
@@ -213,5 +213,5 @@
                      "accentColor":  "#E11D48"
                  }
              ],
-    "releaseTag":  "v2.1.0"
+    "releaseTag":  "v2.2.0"
 }
