@@ -1,5 +1,5 @@
 {
-    "updatedAt":  "2026-12-12T09:59:24Z",
+    "updatedAt":  "2026-12-12T17:36:01Z",
     "schemaVersion":  2,
     "apps":  [
                  {
@@ -123,33 +123,33 @@
                      "accentColor":  "#F59E0B"
                  },
                  {
-                     "buildNumber":  2,
+                     "buildNumber":  3,
                      "id":  "wikirabbit",
                      "windowsExe":  "wikirabbit.exe",
-                     "version":  "2.0.0",
+                     "version":  "2.1.0",
                      "category":  "learning",
                      "androidPackage":  "com.arccraft.wikirabbit",
                      "name":  "Arc Atlas",
-                     "updatedAt":  "2026-12-12T09:57:42Z",
-                     "releaseNotes":  "ArcCraft v2.0 — Modern Craft UI, Nano Banana logos \u0026 previews, English + Arabic RTL, Windows Search indexing, TikTok news Reels, Arc Signal (Markets+Tech), Arc Specs live prices, Arc Atlas portals \u0026 offline packs, Arc Logic 2048/Chroma/Flow Pipes \u0026 Adaptive AI Arc Survivors.",
+                     "updatedAt":  "2026-12-12T17:36:01Z",
+                     "releaseNotes":  "Arc Atlas v2.1 — Multi-source knowledge fusion (8 open APIs beyond Wikipedia, smart synonym \u0026 EN/AR resolution for queries like dual turbo), personalized Picked For You recommendation engine, 8 illustrated Portal Doors, Easy/Balanced/Deep reading modes, zoomable diagram lightbox \u0026 animated constellation map.",
                      "downloads":  {
                                        "android":  {
-                                                       "sizeBytes":  23176919,
-                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/wikirabbit-v2.0.0-android-arm64.apk",
-                                                       "sha256":  "3c70b33ebb8d7ef79c7ad4cd30f98eb6b5c20ff2a9b855f2a5e5f255a0012275"
+                                                       "sizeBytes":  23638279,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.1.0/wikirabbit-v2.1.0-android-arm64.apk",
+                                                       "sha256":  "59c2df283e294b10480e0abf98e3ed6bc37f4ebf2a626669891d489a8593af4a"
                                                    },
                                        "androidArm64":  {
-                                                            "sizeBytes":  23176919,
-                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/wikirabbit-v2.0.0-android-arm64.apk",
-                                                            "sha256":  "3c70b33ebb8d7ef79c7ad4cd30f98eb6b5c20ff2a9b855f2a5e5f255a0012275"
+                                                            "sizeBytes":  23638279,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.1.0/wikirabbit-v2.1.0-android-arm64.apk",
+                                                            "sha256":  "59c2df283e294b10480e0abf98e3ed6bc37f4ebf2a626669891d489a8593af4a"
                                                         },
                                        "windows":  {
-                                                       "sizeBytes":  13046690,
-                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/wikirabbit-v2.0.0-windows-x64.zip",
-                                                       "sha256":  "df04cf1170bf25b442a8a1874334c09ffe4281be15fff447a6ba406f30a241e5"
+                                                       "sizeBytes":  13250904,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.1.0/wikirabbit-v2.1.0-windows-x64.zip",
+                                                       "sha256":  "b4ff07e5d42294118b809f6d873a2f3abb5abb16de7dd477fb80bfc100ca29e2"
                                                    }
                                    },
-                     "tagline":  "Interactive learning portals, photo journeys \u0026 offline packs",
+                     "tagline":  "Multi-source visual learning, Picked For You feed, 8 portals \u0026 offline packs",
                      "accentColor":  "#8B5CF6"
                  },
                  {
@@ -213,5 +213,5 @@
                      "accentColor":  "#E11D48"
                  }
              ],
-    "releaseTag":  "v2.0.0"
+    "releaseTag":  "v2.1.0"
 }
