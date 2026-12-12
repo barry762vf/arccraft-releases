@@ -1,17 +1,121 @@
 [
-  {"id":"cpu_9950x3d","name":"Ryzen 9 9950X3D","brand":"AMD","category":"CPU","year":2025,"priceUsd":699,"perfScore":99,"efficiencyScore":88,"secondaryScore":96,"secondaryLabel":"SINGLE-CORE","specs":{"Cores/Threads":"16C / 32T","Boost":"5.7 GHz","Cache":"144 MB 3D V-Cache","TDP":"170W","Socket":"AM5"}},
-  {"id":"cpu_9800x3d","name":"Ryzen 7 9800X3D","brand":"AMD","category":"CPU","year":2024,"priceUsd":479,"perfScore":94,"efficiencyScore":93,"secondaryScore":95,"secondaryLabel":"GAMING KING","specs":{"Cores/Threads":"8C / 16T","Boost":"5.2 GHz","Cache":"104 MB 3D V-Cache","TDP":"120W","Socket":"AM5"}},
-  {"id":"cpu_285k","name":"Core Ultra 9 285K","brand":"Intel","category":"CPU","year":2024,"priceUsd":589,"perfScore":93,"efficiencyScore":84,"secondaryScore":94,"secondaryLabel":"SINGLE-CORE","specs":{"Cores/Threads":"24C (8P+16E)","Boost":"5.7 GHz","NPU":"13 TOPS","TDP":"125W-250W","Socket":"LGA1851"}},
-  {"id":"cpu_m4max","name":"Apple M4 Max","brand":"Apple","category":"CPU","year":2024,"priceUsd":1100,"perfScore":96,"efficiencyScore":99,"secondaryScore":99,"secondaryLabel":"SINGLE-CORE","specs":{"Cores":"16C (12P+4E)","Memory BW":"546 GB/s Unified","GPU":"40-Core Integrated","TDP":"~45W","Node":"3nm N3E"}},
-  {"id":"gpu_5090","name":"GeForce RTX 5090","brand":"NVIDIA","category":"GPU","year":2025,"priceUsd":1999,"perfScore":100,"efficiencyScore":76,"secondaryScore":100,"secondaryLabel":"AI / RT","specs":{"VRAM":"32 GB GDDR7","Bus":"512-bit","TGP":"575W","DLSS":"DLSS 4 Multi-Frame","Arch":"Blackwell"}},
-  {"id":"gpu_5080","name":"GeForce RTX 5080","brand":"NVIDIA","category":"GPU","year":2025,"priceUsd":999,"perfScore":86,"efficiencyScore":86,"secondaryScore":90,"secondaryLabel":"AI / RT","specs":{"VRAM":"16 GB GDDR7","Bus":"256-bit","TGP":"360W","DLSS":"DLSS 4","Arch":"Blackwell"}},
-  {"id":"gpu_9070xt","name":"Radeon RX 9070 XT","brand":"AMD","category":"GPU","year":2025,"priceUsd":599,"perfScore":79,"efficiencyScore":88,"secondaryScore":81,"secondaryLabel":"RASTER VALUE","specs":{"VRAM":"16 GB GDDR6","Bus":"256-bit","TGP":"304W","Upscaling":"FSR 4 ML","Arch":"RDNA 4"}},
-  {"id":"gpu_5070ti","name":"GeForce RTX 5070 Ti","brand":"NVIDIA","category":"GPU","year":2025,"priceUsd":749,"perfScore":81,"efficiencyScore":89,"secondaryScore":85,"secondaryLabel":"AI / RT","specs":{"VRAM":"16 GB GDDR7","Bus":"256-bit","TGP":"300W","DLSS":"DLSS 4","Arch":"Blackwell"}},
-  {"id":"ph_s25u","name":"Galaxy S25 Ultra","brand":"Samsung","category":"PHONE","year":2025,"priceUsd":1299,"perfScore":96,"efficiencyScore":92,"secondaryScore":95,"secondaryLabel":"DISPLAY/CAM","specs":{"SoC":"Snapdragon 8 Elite","Display":"6.9\" 120Hz LTPO AMOLED","Battery":"5000 mAh / 45W","Camera":"200MP + 5x Periscope","Stylus":"S-Pen Built-in"}},
-  {"id":"ph_ip16p","name":"iPhone 16 Pro Max","brand":"Apple","category":"PHONE","year":2024,"priceUsd":1199,"perfScore":95,"efficiencyScore":96,"secondaryScore":96,"secondaryLabel":"VIDEO/BATT","specs":{"SoC":"Apple A18 Pro","Display":"6.9\" 120Hz ProMotion","Battery":"4685 mAh","Camera":"48MP + 5x Tetraprism","Build":"Grade 5 Titanium"}},
-  {"id":"ph_op13","name":"OnePlus 13","brand":"OnePlus","category":"PHONE","year":2025,"priceUsd":899,"perfScore":95,"efficiencyScore":94,"secondaryScore":97,"secondaryLabel":"BATTERY/CHG","specs":{"SoC":"Snapdragon 8 Elite","Display":"6.82\" 120Hz LTPO","Battery":"6000 mAh Si/C 100W","IP Rating":"IP68 + IP69","RAM":"Up to 24 GB"}},
-  {"id":"ph_px10p","name":"Pixel 10 Pro","brand":"Google","category":"PHONE","year":2025,"priceUsd":999,"perfScore":86,"efficiencyScore":91,"secondaryScore":95,"secondaryLabel":"AI / PHOTO","specs":{"SoC":"Tensor G5 (3nm)","Display":"6.3\" Super Actua 120Hz","Battery":"4900 mAh","Updates":"7 Years OS","Camera":"50MP + 5x Tele"}},
-  {"id":"lap_mbp16","name":"MacBook Pro 16 (M4 Max)","brand":"Apple","category":"LAPTOP","year":2024,"priceUsd":3499,"perfScore":98,"efficiencyScore":99,"secondaryScore":99,"secondaryLabel":"BATTERY","specs":{"Chip":"M4 Max 16C / 40GPU","Display":"16.2\" Mini-LED 120Hz","RAM":"36-128 GB Unified","Battery":"Up to 24 hrs","Weight":"2.14 kg"}},
-  {"id":"lap_g16","name":"ROG Zephyrus G16 OLED","brand":"ASUS","category":"LAPTOP","year":2025,"priceUsd":2499,"perfScore":94,"efficiencyScore":84,"secondaryScore":95,"secondaryLabel":"OLED 240HZ","specs":{"GPU":"RTX 5080 Laptop","Display":"16\" 2.5K 240Hz OLED","Chassis":"CNC Aluminum 1.85 kg","Battery":"90 Wh","Audio":"6-Speaker Array"}},
-  {"id":"lap_mba15","name":"MacBook Air 15 (M4)","brand":"Apple","category":"LAPTOP","year":2025,"priceUsd":1199,"perfScore":84,"efficiencyScore":99,"secondaryScore":96,"secondaryLabel":"SILENT/VALUE","specs":{"Chip":"Apple M4 10C","Cooling":"Fanless Silent","RAM":"16-32 GB","Battery":"18 hrs","Weight":"1.51 kg"}}
+  {
+    "id": "ph_s25u", "name": "Galaxy S25 Ultra", "brand": "Samsung", "category": "PHONE", "year": 2025,
+    "priceUsd": 1149, "prevPriceUsd": 1299, "priceHistory": [1299, 1299, 1249, 1199, 1179, 1149],
+    "benchmarkScore": 97, "benchmarkLabel": "Geekbench 6: 9,850", "communityRating": 4.8, "efficiencyScore": 92,
+    "imageUrl": "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=600&q=80",
+    "specs": {"Chipset": "Snapdragon 8 Elite", "Display": "6.9\" 120Hz LTPO AMOLED", "Camera": "200MP + 5x Periscope", "Battery": "5000 mAh • 45W", "RAM/Storage": "12GB / 256GB–1TB", "Special": "Titanium + S-Pen"}
+  },
+  {
+    "id": "ph_ip16pm", "name": "iPhone 16 Pro Max", "brand": "Apple", "category": "PHONE", "year": 2024,
+    "priceUsd": 1199, "prevPriceUsd": 1199, "priceHistory": [1199, 1199, 1199, 1199, 1199, 1199],
+    "benchmarkScore": 96, "benchmarkLabel": "Geekbench 6: 9,120", "communityRating": 4.8, "efficiencyScore": 96,
+    "imageUrl": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=600&q=80",
+    "specs": {"Chipset": "Apple A18 Pro (3nm)", "Display": "6.9\" 120Hz ProMotion", "Camera": "48MP + 5x Tetraprism", "Battery": "4685 mAh • 33h Video", "RAM/Storage": "8GB / 256GB–1TB", "Special": "Grade 5 Titanium"}
+  },
+  {
+    "id": "ph_op13", "name": "OnePlus 13", "brand": "OnePlus", "category": "PHONE", "year": 2025,
+    "priceUsd": 849, "prevPriceUsd": 899, "priceHistory": [899, 899, 899, 879, 869, 849],
+    "benchmarkScore": 96, "benchmarkLabel": "AnTuTu: 2.92M", "communityRating": 4.9, "efficiencyScore": 95,
+    "imageUrl": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600&q=80",
+    "specs": {"Chipset": "Snapdragon 8 Elite", "Display": "6.82\" 120Hz BOE X2", "Camera": "50MP Hasselblad Triple", "Battery": "6000 mAh Si/C • 100W", "RAM/Storage": "16GB / 512GB", "Special": "IP68 + IP69"}
+  },
+  {
+    "id": "ph_px10p", "name": "Pixel 10 Pro", "brand": "Google", "category": "PHONE", "year": 2025,
+    "priceUsd": 949, "prevPriceUsd": 999, "priceHistory": [999, 999, 999, 979, 949, 949],
+    "benchmarkScore": 87, "benchmarkLabel": "Geekbench 6: 6,900", "communityRating": 4.7, "efficiencyScore": 91,
+    "imageUrl": "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=600&q=80",
+    "specs": {"Chipset": "Tensor G5 (TSMC 3nm)", "Display": "6.3\" Super Actua 120Hz", "Camera": "50MP + 5x Telephoto", "Battery": "4900 mAh", "RAM/Storage": "16GB / 256GB", "Special": "7 Years OS Updates"}
+  },
+  {
+    "id": "ph_xm15u", "name": "Xiaomi 15 Ultra", "brand": "Xiaomi", "category": "PHONE", "year": 2025,
+    "priceUsd": 1099, "prevPriceUsd": 1149, "priceHistory": [1149, 1149, 1129, 1119, 1099, 1099],
+    "benchmarkScore": 97, "benchmarkLabel": "AnTuTu: 2.88M", "communityRating": 4.7, "efficiencyScore": 93,
+    "imageUrl": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&q=80",
+    "specs": {"Chipset": "Snapdragon 8 Elite", "Display": "6.73\" 2K 120Hz LTPO", "Camera": "1\" Leica + 200MP 4.3x", "Battery": "5410 mAh • 90W", "RAM/Storage": "16GB / 512GB", "Special": "Leica Optics"}
+  },
+  {
+    "id": "cpu_9950x3d", "name": "Ryzen 9 9950X3D", "brand": "AMD", "category": "CPU", "year": 2025,
+    "priceUsd": 699, "prevPriceUsd": 699, "priceHistory": [699, 729, 719, 699, 699, 699],
+    "benchmarkScore": 99, "benchmarkLabel": "Cinebench R24: 2,340", "communityRating": 4.9, "efficiencyScore": 89,
+    "imageUrl": "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?w=600&q=80",
+    "specs": {"Cores / Threads": "16C / 32T", "Max Boost": "5.7 GHz", "L3 Cache": "128 MB 3D V-Cache", "TDP": "170W", "Socket": "AM5"}
+  },
+  {
+    "id": "cpu_9800x3d", "name": "Ryzen 7 9800X3D", "brand": "AMD", "category": "CPU", "year": 2024,
+    "priceUsd": 469, "prevPriceUsd": 499, "priceHistory": [479, 529, 519, 499, 479, 469],
+    "benchmarkScore": 95, "benchmarkLabel": "Gaming #1 Overall", "communityRating": 5.0, "efficiencyScore": 94,
+    "imageUrl": "https://images.unsplash.com/photo-1555617981-dac3880eac6e?w=600&q=80",
+    "specs": {"Cores / Threads": "8C / 16T", "Max Boost": "5.2 GHz", "L3 Cache": "96 MB 3D V-Cache", "TDP": "120W", "Socket": "AM5"}
+  },
+  {
+    "id": "cpu_285k", "name": "Core Ultra 9 285K", "brand": "Intel", "category": "CPU", "year": 2024,
+    "priceUsd": 549, "prevPriceUsd": 589, "priceHistory": [589, 599, 589, 579, 569, 549],
+    "benchmarkScore": 94, "benchmarkLabel": "Cinebench R24: 2,290", "communityRating": 4.3, "efficiencyScore": 85,
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80",
+    "specs": {"Cores / Threads": "24C (8P + 16E)", "Max Boost": "5.7 GHz", "NPU": "13 TOPS Built-in", "TDP": "125W–250W", "Socket": "LGA 1851"}
+  },
+  {
+    "id": "cpu_9700x", "name": "Ryzen 7 9700X", "brand": "AMD", "category": "CPU", "year": 2024,
+    "priceUsd": 309, "prevPriceUsd": 359, "priceHistory": [359, 349, 339, 329, 319, 309],
+    "benchmarkScore": 84, "benchmarkLabel": "Cinebench R24: 1,240", "communityRating": 4.7, "efficiencyScore": 97,
+    "imageUrl": "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?w=600&q=80",
+    "specs": {"Cores / Threads": "8C / 16T", "Max Boost": "5.5 GHz", "L3 Cache": "32 MB", "TDP": "65W Ultra-Cool", "Socket": "AM5"}
+  },
+  {
+    "id": "gpu_5090", "name": "GeForce RTX 5090", "brand": "NVIDIA", "category": "GPU", "year": 2025,
+    "priceUsd": 2199, "prevPriceUsd": 1999, "priceHistory": [1999, 2099, 2149, 2199, 2249, 2199],
+    "benchmarkScore": 100, "benchmarkLabel": "3DMark Steel Nomad: 14,200", "communityRating": 4.6, "efficiencyScore": 76,
+    "imageUrl": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=600&q=80",
+    "specs": {"VRAM": "32 GB GDDR7", "Memory Bus": "512-bit (1.79 TB/s)", "TGP": "575W", "Upscaling": "DLSS 4 Multi-Frame", "Architecture": "Blackwell"}
+  },
+  {
+    "id": "gpu_5080", "name": "GeForce RTX 5080", "brand": "NVIDIA", "category": "GPU", "year": 2025,
+    "priceUsd": 1049, "prevPriceUsd": 999, "priceHistory": [999, 1099, 1089, 1069, 1049, 1049],
+    "benchmarkScore": 87, "benchmarkLabel": "3DMark Steel Nomad: 8,600", "communityRating": 4.4, "efficiencyScore": 87,
+    "imageUrl": "https://images.unsplash.com/photo-1591488320449-011701bb6704?w=600&q=80",
+    "specs": {"VRAM": "16 GB GDDR7", "Memory Bus": "256-bit", "TGP": "360W", "Upscaling": "DLSS 4", "Architecture": "Blackwell"}
+  },
+  {
+    "id": "gpu_9070xt", "name": "Radeon RX 9070 XT", "brand": "AMD", "category": "GPU", "year": 2025,
+    "priceUsd": 599, "prevPriceUsd": 649, "priceHistory": [649, 649, 629, 619, 599, 599],
+    "benchmarkScore": 82, "benchmarkLabel": "3DMark Steel Nomad: 7,350", "communityRating": 4.9, "efficiencyScore": 90,
+    "imageUrl": "https://images.unsplash.com/photo-1587202372616-b43abea06c2a?w=600&q=80",
+    "specs": {"VRAM": "16 GB GDDR6", "Memory Bus": "256-bit", "TGP": "304W", "Upscaling": "FSR 4 ML", "Architecture": "RDNA 4"}
+  },
+  {
+    "id": "gpu_5070ti", "name": "GeForce RTX 5070 Ti", "brand": "NVIDIA", "category": "GPU", "year": 2025,
+    "priceUsd": 749, "prevPriceUsd": 799, "priceHistory": [799, 829, 799, 779, 759, 749],
+    "benchmarkScore": 83, "benchmarkLabel": "3DMark Steel Nomad: 7,420", "communityRating": 4.6, "efficiencyScore": 91,
+    "imageUrl": "https://images.unsplash.com/photo-1591488320449-011701bb6704?w=600&q=80",
+    "specs": {"VRAM": "16 GB GDDR7", "Memory Bus": "256-bit", "TGP": "300W", "Upscaling": "DLSS 4", "Architecture": "Blackwell"}
+  },
+  {
+    "id": "lap_mbp16", "name": "MacBook Pro 16 (M4 Max)", "brand": "Apple", "category": "LAPTOP", "year": 2024,
+    "priceUsd": 3299, "prevPriceUsd": 3499, "priceHistory": [3499, 3499, 3399, 3399, 3349, 3299],
+    "benchmarkScore": 99, "benchmarkLabel": "Geekbench 6: 26,600", "communityRating": 4.9, "efficiencyScore": 99,
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600&q=80",
+    "specs": {"Chip": "M4 Max 16C / 40GPU", "Display": "16.2\" Mini-LED 120Hz", "RAM": "36–128GB Unified", "Battery": "Up to 24 hrs", "Weight": "2.14 kg"}
+  },
+  {
+    "id": "lap_g16", "name": "ROG Zephyrus G16 OLED", "brand": "ASUS", "category": "LAPTOP", "year": 2025,
+    "priceUsd": 2349, "prevPriceUsd": 2499, "priceHistory": [2499, 2499, 2449, 2399, 2399, 2349],
+    "benchmarkScore": 95, "benchmarkLabel": "Gaming Ultrabook #1", "communityRating": 4.8, "efficiencyScore": 85,
+    "imageUrl": "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=600&q=80",
+    "specs": {"GPU": "RTX 5080 Laptop", "Display": "16\" 2.5K 240Hz OLED", "Build": "CNC Aluminum 1.85 kg", "Battery": "90 Wh", "Audio": "6-Speaker Studio"}
+  },
+  {
+    "id": "lap_mba15", "name": "MacBook Air 15 (M4)", "brand": "Apple", "category": "LAPTOP", "year": 2025,
+    "priceUsd": 1099, "prevPriceUsd": 1199, "priceHistory": [1199, 1199, 1149, 1149, 1099, 1099],
+    "benchmarkScore": 86, "benchmarkLabel": "Geekbench 6: 14,900", "communityRating": 4.9, "efficiencyScore": 99,
+    "imageUrl": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?w=600&q=80",
+    "specs": {"Chip": "Apple M4 10-Core", "Cooling": "100% Silent Fanless", "RAM": "16–32GB Unified", "Battery": "18 Hours", "Weight": "1.51 kg"}
+  },
+  {
+    "id": "lap_x1c", "name": "ThinkPad X1 Carbon Gen 13", "brand": "Lenovo", "category": "LAPTOP", "year": 2025,
+    "priceUsd": 1849, "prevPriceUsd": 1999, "priceHistory": [1999, 1999, 1949, 1899, 1849, 1849],
+    "benchmarkScore": 85, "benchmarkLabel": "Business Flagship #1", "communityRating": 4.7, "efficiencyScore": 95,
+    "imageUrl": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600&q=80",
+    "specs": {"Chip": "Core Ultra 7 258V", "Display": "14\" 2.8K 120Hz OLED", "RAM": "32GB LPDDR5X", "Battery": "17 Hours", "Weight": "0.98 kg Featherweight"}
+  }
 ]
