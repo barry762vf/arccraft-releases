@@ -1,5 +1,5 @@
 {
-    "updatedAt":  "2026-12-13T17:25:46Z",
+    "updatedAt":  "2026-12-15T02:12:31Z",
     "schemaVersion":  2,
     "apps":  [
                  {
@@ -123,30 +123,30 @@
                      "accentColor":  "#F59E0B"
                  },
                  {
-                     "buildNumber":  5,
+                     "buildNumber":  6,
                      "id":  "wikirabbit",
                      "windowsExe":  "wikirabbit.exe",
-                     "version":  "3.0.0",
+                     "version":  "4.0.0",
                      "category":  "learning",
                      "androidPackage":  "com.arccraft.wikirabbit",
                      "name":  "Arc Atlas",
-                     "updatedAt":  "2026-12-13T17:25:46Z",
-                     "releaseNotes":  "Arc Atlas v3.0 — Visual Knowledge Studio overhaul: bespoke PC \u0026 Mobile Studio Chrome (74px icon dock + ONE unified top Omnibar with Back/Forward history, arrow-key autocomplete \u0026 Ctrl+K), full mouse-wheel/drag scrolling + responsive Bento grids (no horizontal traps), sub-second two-phase progressive streaming with Alternate Match Switcher, Visual Brief with modular Concept Cards \u0026 Focused Concept Modal, Side-by-Side VS Comparison Studio (\u0027dual turbo vs supercharger\u0027), Deep Reader, Sources \u0026 Research Hub, Mind Map, and Wikimedia-compliant reliable photo loading.",
+                     "updatedAt":  "2026-12-15T02:12:31Z",
+                     "releaseNotes":  "Arc Atlas v4.0 — Full 4-Pillar Rework: Multi-tab PC workspace (Ctrl+T/W/K, Alt+Arrows), draggable Split-Screen Companion (Expandable Knowledge Galaxy Map, Personal Study Notebook, Built-in \u0026 Ollama/BYOK AI Copilot), bundled editorial typography (Plus Jakarta Sans, Newsreader Serif, IBM Plex Sans Arabic), 3 Reading Surfaces (Obsidian Dark, Warm Paper, Sepia Book) with ambient realm tinting, Interactive Engineering Airflow Lab \u0026 subject-unique learning modules for all 8 realms, 5-Step Guided Learning Paths, Podcast Audio Read-Aloud (Windows SAPI + Android TTS), one-screen Visual Cheat Sheet PNG export, Click-to-Define term popovers, 0ms local disk cache, NASA/Europe PMC/ArXiv/YouTube sources, live EN-\u003eAR knowledge bridge, Curiosity Onboarding, and Today\u0027s Curiosity daily briefing.",
                      "downloads":  {
                                        "android":  {
-                                                       "sizeBytes":  23958315,
-                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v3.0.0/wikirabbit-v3.0.0-android-arm64.apk",
-                                                       "sha256":  "0fac6f62477ff7c7a8580876592b1ffffe555a463d36de785c3fb825c0218a75"
+                                                       "sizeBytes":  25146930,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v4.0.0/wikirabbit-v4.0.0-android-arm64.apk",
+                                                       "sha256":  "38b45fb1e7da8133801bba80a31bd9f7abb27ec7b96b0302d27259c980a3c4b8"
                                                    },
                                        "androidArm64":  {
-                                                            "sizeBytes":  23958315,
-                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v3.0.0/wikirabbit-v3.0.0-android-arm64.apk",
-                                                            "sha256":  "0fac6f62477ff7c7a8580876592b1ffffe555a463d36de785c3fb825c0218a75"
+                                                            "sizeBytes":  25146930,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v4.0.0/wikirabbit-v4.0.0-android-arm64.apk",
+                                                            "sha256":  "38b45fb1e7da8133801bba80a31bd9f7abb27ec7b96b0302d27259c980a3c4b8"
                                                         },
                                        "windows":  {
-                                                       "sizeBytes":  13513167,
-                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v3.0.0/wikirabbit-v3.0.0-windows-x64.zip",
-                                                       "sha256":  "5b452dee27d241a487395c15225cea39877565d440d88a2e2b47e10caab07a8c"
+                                                       "sizeBytes":  14393283,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v4.0.0/wikirabbit-v4.0.0-windows-x64.zip",
+                                                       "sha256":  "ececbae1e92a705d7c059c56e79519f6a955d5503644cf62793fb60418f8e54e"
                                                    }
                                    },
                      "tagline":  "Multi-source visual learning, Picked For You feed, 8 portals \u0026 offline packs",
@@ -213,5 +213,5 @@
                      "accentColor":  "#E11D48"
                  }
              ],
-    "releaseTag":  "v3.0.0"
+    "releaseTag":  "v4.0.0"
 }
