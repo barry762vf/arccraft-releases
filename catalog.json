@@ -1,5 +1,5 @@
 {
-    "updatedAt":  "2026-12-15T21:50:02Z",
+    "updatedAt":  "2026-12-15T22:39:06Z",
     "schemaVersion":  2,
     "apps":  [
                  {
@@ -123,30 +123,30 @@
                      "accentColor":  "#F59E0B"
                  },
                  {
-                     "buildNumber":  7,
+                     "buildNumber":  8,
                      "id":  "wikirabbit",
                      "windowsExe":  "wikirabbit.exe",
-                     "version":  "5.0.0",
+                     "version":  "5.1.0",
                      "category":  "learning",
                      "androidPackage":  "com.arccraft.wikirabbit",
                      "name":  "Arc Atlas",
-                     "updatedAt":  "2026-12-15T21:50:02Z",
-                     "releaseNotes":  "Arc Atlas v5.0 — 95%+ Full Arabic Auto-Translation Engine (titles, summaries, chapters, timelines, captions, glossary, related topics, textbooks \u0026 papers translated automatically + live language switch), Rick \u0026 Morty Style 25 FPS Swirling Dimensional Portals \u0026 Interactive Portal Chambers, App-Wide 25 FPS Stylized Animation Engine (Portal Gun Random Warp, 25fps Neural Tech Flow Lab, 25fps Cosmic Orbital Gravity Lab, 25fps Engineering Turbo Lab, 25fps Podcast Equalizer, 25fps Hero Starfield), Interactive 3D Flip Recap Cards, and Brand-New Nano Banana Studio App Logo \u0026 Portal Observatory Hero Banner.",
+                     "updatedAt":  "2026-12-15T22:39:06Z",
+                     "releaseNotes":  "Arc Atlas v5.1 — Guided Visual Story Sequence \u0026 Phone-First Craft Rework: Clean 5-stage learning flow (1. 20-Second Big Idea -\u003e 2. Connected Numbered Steps 01/02/03 with Inline Paired Visuals, 2-second takeaway callouts \u0026 \u0027Understood\u0027 mastery ticks -\u003e 3. 25fps Interactive Labs \u0026 Visuals -\u003e 4. Flip Recall Cards \u0026 Timeline -\u003e 5. 5-Step Mastery Path \u0026 Next Topics), live reading progress track + Quick-Jump Sequence Rail, thumb-friendly full-size mobile mode tabs (no shrunk text), decluttered 3-action mobile hero bar + Study \u0026 Reading Tools bottom sheet, 25fps Portal Gun Warp orb in the mobile top bar, and a 2-column Knowledge Portals grid on phones.",
                      "downloads":  {
                                        "android":  {
-                                                       "sizeBytes":  25312094,
-                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v5.0.0/wikirabbit-v5.0.0-android-arm64.apk",
-                                                       "sha256":  "99f09694613a4f7c191da9ffa8ebfc1f65a0480a7594774f3397bdfbc0d190fa"
+                                                       "sizeBytes":  25377822,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v5.1.0/wikirabbit-v5.1.0-android-arm64.apk",
+                                                       "sha256":  "2e6a03acedc89f10a2c0f05ca6135fc5916318022f0904cbc0616896b4cb8553"
                                                    },
                                        "androidArm64":  {
-                                                            "sizeBytes":  25312094,
-                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v5.0.0/wikirabbit-v5.0.0-android-arm64.apk",
-                                                            "sha256":  "99f09694613a4f7c191da9ffa8ebfc1f65a0480a7594774f3397bdfbc0d190fa"
+                                                            "sizeBytes":  25377822,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v5.1.0/wikirabbit-v5.1.0-android-arm64.apk",
+                                                            "sha256":  "2e6a03acedc89f10a2c0f05ca6135fc5916318022f0904cbc0616896b4cb8553"
                                                         },
                                        "windows":  {
-                                                       "sizeBytes":  14571062,
-                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v5.0.0/wikirabbit-v5.0.0-windows-x64.zip",
-                                                       "sha256":  "99cd93b841a6f1c2ce9f73215593ec5856f26a4444b1b3f30fdee1332b396edc"
+                                                       "sizeBytes":  14585923,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v5.1.0/wikirabbit-v5.1.0-windows-x64.zip",
+                                                       "sha256":  "a52cea3e906598eccf283e8cb00cf9639d39bc7da6b1e8bb69d744210487768f"
                                                    }
                                    },
                      "tagline":  "Multi-source visual learning, Picked For You feed, 8 portals \u0026 offline packs",
@@ -213,5 +213,5 @@
                      "accentColor":  "#E11D48"
                  }
              ],
-    "releaseTag":  "v5.0.0"
+    "releaseTag":  "v5.1.0"
 }
