@@ -1,35 +1,35 @@
 {
-    "updatedAt":  "2026-12-15T22:39:06Z",
+    "updatedAt":  "2026-12-16T23:00:05Z",
     "schemaVersion":  2,
     "apps":  [
                  {
-                     "buildNumber":  2,
+                     "buildNumber":  3,
                      "id":  "arccraft_hub",
                      "windowsExe":  "arccraft_hub.exe",
-                     "version":  "2.0.0",
+                     "version":  "3.0.0",
                      "category":  "hub",
                      "androidPackage":  "com.arccraft.hub",
                      "name":  "Arc Hub",
-                     "updatedAt":  "2026-12-12T09:53:08Z",
-                     "releaseNotes":  "ArcCraft v2.0 — Modern Craft UI, Nano Banana logos \u0026 previews, English + Arabic RTL, Windows Search indexing, TikTok news Reels, Arc Signal (Markets+Tech), Arc Specs live prices, Arc Atlas portals \u0026 offline packs, Arc Logic 2048/Chroma/Flow Pipes \u0026 Adaptive AI Arc Survivors.",
+                     "updatedAt":  "2026-12-16T22:59:18Z",
+                     "releaseNotes":  "ArcCraft Suite v3.0 — Introducing Arc Sound (ad-free Spotify alternative with Taste Profile, Spotify playlist importer, Live Synced Lyrics, Offline Downloads \u0026 8-slide Year-End Wrapped) + Full Arc Hub v3.0 Rework (Spotlight Hero Carousel, Suite Health Strip, Sort \u0026 Compact List view, Storage \u0026 Cache Manager, Arc Sound Today widget \u0026 upgraded App Detail modals).",
                      "downloads":  {
                                        "android":  {
-                                                       "sizeBytes":  23834179,
-                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/arccraft_hub-v2.0.0-android-arm64.apk",
-                                                       "sha256":  "8d42c5803fd91edb073cf6d8e21cae14d882629b5b15dd9c1acb2c710ce87b52"
+                                                       "sizeBytes":  24472449,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v3.0.0/arccraft_hub-v3.0.0-android-arm64.apk",
+                                                       "sha256":  "bc7bde88c9710c631c273aa5016b48b28c1882810ad8add7cee6c1f0a31e9474"
                                                    },
                                        "androidArm64":  {
-                                                            "sizeBytes":  23834179,
-                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/arccraft_hub-v2.0.0-android-arm64.apk",
-                                                            "sha256":  "8d42c5803fd91edb073cf6d8e21cae14d882629b5b15dd9c1acb2c710ce87b52"
+                                                            "sizeBytes":  24472449,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v3.0.0/arccraft_hub-v3.0.0-android-arm64.apk",
+                                                            "sha256":  "bc7bde88c9710c631c273aa5016b48b28c1882810ad8add7cee6c1f0a31e9474"
                                                         },
                                        "windows":  {
-                                                       "sizeBytes":  13493791,
-                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/arccraft_hub-v2.0.0-windows-x64.zip",
-                                                       "sha256":  "dc3d5b0a26caab75f62536bd893a3e5c3096f51349e010ef786851df870fa880"
+                                                       "sizeBytes":  13971558,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v3.0.0/arccraft_hub-v3.0.0-windows-x64.zip",
+                                                       "sha256":  "1c25031c6e25d88a13820ddd7867b4baa89d4672fec3f9f9c873df849634df82"
                                                    }
                                    },
-                     "tagline":  "Install, launch \u0026 update the entire Arc app suite",
+                     "tagline":  "Install, launch \u0026 update the entire 8-app ArcCraft studio suite",
                      "accentColor":  "#10B981"
                  },
                  {
@@ -211,7 +211,37 @@
                                    },
                      "tagline":  "60fps sci-fi roguelite with bosses \u0026 adaptive Nemesis AI",
                      "accentColor":  "#E11D48"
+                 },
+                 {
+                     "buildNumber":  3,
+                     "id":  "arcsound",
+                     "windowsExe":  "arcsound.exe",
+                     "version":  "3.0.0",
+                     "category":  "music",
+                     "androidPackage":  "com.arccraft.arcsound",
+                     "name":  "Arc Sound",
+                     "updatedAt":  "2026-12-16T23:00:05Z",
+                     "releaseNotes":  "ArcCraft Suite v3.0 — Introducing Arc Sound (ad-free Spotify alternative with Taste Profile, Spotify playlist importer, Live Synced Lyrics, Offline Downloads \u0026 8-slide Year-End Wrapped) + Full Arc Hub v3.0 Rework (Spotlight Hero Carousel, Suite Health Strip, Sort \u0026 Compact List view, Storage \u0026 Cache Manager, Arc Sound Today widget \u0026 upgraded App Detail modals).",
+                     "downloads":  {
+                                       "android":  {
+                                                       "sizeBytes":  25460284,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v3.0.0/arcsound-v3.0.0-android-arm64.apk",
+                                                       "sha256":  "f9f454a84cf227612aa371b1c8c8100db17ac999c31fb25af3d8bc11487d3ec7"
+                                                   },
+                                       "androidArm64":  {
+                                                            "sizeBytes":  25460284,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v3.0.0/arcsound-v3.0.0-android-arm64.apk",
+                                                            "sha256":  "f9f454a84cf227612aa371b1c8c8100db17ac999c31fb25af3d8bc11487d3ec7"
+                                                        },
+                                       "windows":  {
+                                                       "sizeBytes":  14238392,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v3.0.0/arcsound-v3.0.0-windows-x64.zip",
+                                                       "sha256":  "2fe47f60caefce9eb1cf9bffa67e82db7757990690863ce4260be42dcc812007"
+                                                   }
+                                   },
+                     "tagline":  "Ad-free music streaming, synced lyrics, taste profile \u0026 Year-End Wrapped",
+                     "accentColor":  "#1ED760"
                  }
              ],
-    "releaseTag":  "v5.1.0"
+    "releaseTag":  "v3.0.0"
 }
