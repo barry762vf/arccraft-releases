@@ -1,247 +1,247 @@
 {
-    "updatedAt": "2026-12-17T05:04:40Z",
-    "schemaVersion": 2,
-    "apps": [
-        {
-            "buildNumber": 4,
-            "id": "arccraft_hub",
-            "windowsExe": "arccraft_hub.exe",
-            "version": "3.1.0",
-            "category": "hub",
-            "androidPackage": "com.arccraft.hub",
-            "name": "Arc Hub",
-            "updatedAt": "2026-12-17T06:44:13Z",
-            "releaseNotes": "ArcCraft Suite v3.1.0 — Fixed Arc Sound Audio Playback (verified iOS-client HTTP 206 audio/mp4 extraction + built-in LocalAudioProxy + Android music AudioContext + working M4A offline downloads), Complete 360px Phone-Size Layout Overhaul across Arc Sound & Arc Hub (zero overflows on every tab), Interactive Artist Discography Sheets, Editable Playlists & Custom Favorite Artists.",
-            "downloads": {
-                "android": {
-                    "sizeBytes": 24472449,
-                    "url": "https://github.com/barry762vf/arccraft-releases/releases/download/v3.1.0/arccraft_hub-v3.1.0-android-arm64.apk",
-                    "sha256": "aba144d03c1f25dd25d012cad4f3158da38dc4a6c6e46f8ecb3a3595e519bba0"
-                },
-                "androidArm64": {
-                    "sizeBytes": 24472449,
-                    "url": "https://github.com/barry762vf/arccraft-releases/releases/download/v3.1.0/arccraft_hub-v3.1.0-android-arm64.apk",
-                    "sha256": "aba144d03c1f25dd25d012cad4f3158da38dc4a6c6e46f8ecb3a3595e519bba0"
-                },
-                "windows": {
-                    "sizeBytes": 13973395,
-                    "url": "https://github.com/barry762vf/arccraft-releases/releases/download/v3.1.0/arccraft_hub-v3.1.0-windows-x64.zip",
-                    "sha256": "6a69a492236f0ffd657f3ece93f97ed9bd6d5b09c68055d938f04eba839382d1"
-                }
-            },
-            "tagline": "Install, launch & update the entire 8-app ArcCraft studio suite",
-            "accentColor": "#10B981"
-        },
-        {
-            "buildNumber": 2,
-            "id": "pulsewire",
-            "windowsExe": "pulsewire.exe",
-            "version": "2.0.0",
-            "category": "news",
-            "androidPackage": "com.arccraft.pulsewire",
-            "name": "Arc Pulse",
-            "updatedAt": "2026-12-12T09:54:11Z",
-            "releaseNotes": "ArcCraft v2.0 — Modern Craft UI, Nano Banana logos & previews, English + Arabic RTL, Windows Search indexing, TikTok news Reels, Arc Signal (Markets+Tech), Arc Specs live prices, Arc Atlas portals & offline packs, Arc Logic 2048/Chroma/Flow Pipes & Adaptive AI Arc Survivors.",
-            "downloads": {
-                "android": {
-                    "sizeBytes": 23689099,
-                    "url": "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/pulsewire-v2.0.0-android-arm64.apk",
-                    "sha256": "e61a2b2d4f3e93cd68cb0dea2ea91bed3b9193b0c63e4914e47f267dbb59ca01"
-                },
-                "androidArm64": {
-                    "sizeBytes": 23689099,
-                    "url": "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/pulsewire-v2.0.0-android-arm64.apk",
-                    "sha256": "e61a2b2d4f3e93cd68cb0dea2ea91bed3b9193b0c63e4914e47f267dbb59ca01"
-                },
-                "windows": {
-                    "sizeBytes": 13310730,
-                    "url": "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/pulsewire-v2.0.0-windows-x64.zip",
-                    "sha256": "5c25fab0ac3aa2e99e6443db27b6e31691243ab0a16629f732f9592865ed80cb"
-                }
-            },
-            "tagline": "Visual real-time news magazine, Reels briefs & deep interests",
-            "accentColor": "#F43F5E"
-        },
-        {
-            "buildNumber": 2,
-            "id": "signalfeed",
-            "windowsExe": "signalfeed.exe",
-            "version": "2.0.0",
-            "category": "tech",
-            "androidPackage": "com.arccraft.signalfeed",
-            "name": "Arc Signal",
-            "updatedAt": "2026-12-12T09:55:42Z",
-            "releaseNotes": "ArcCraft v2.0 — Modern Craft UI, Nano Banana logos & previews, English + Arabic RTL, Windows Search indexing, TikTok news Reels, Arc Signal (Markets+Tech), Arc Specs live prices, Arc Atlas portals & offline packs, Arc Logic 2048/Chroma/Flow Pipes & Adaptive AI Arc Survivors.",
-            "downloads": {
-                "android": {
-                    "sizeBytes": 23997969,
-                    "url": "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/signalfeed-v2.0.0-android-arm64.apk",
-                    "sha256": "a2d2c1d1fd020c341942246ce61f2238e74e1a8db272d986384885d5fdafc9b5"
-                },
-                "androidArm64": {
-                    "sizeBytes": 23997969,
-                    "url": "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/signalfeed-v2.0.0-android-arm64.apk",
-                    "sha256": "a2d2c1d1fd020c341942246ce61f2238e74e1a8db272d986384885d5fdafc9b5"
-                },
-                "windows": {
-                    "sizeBytes": 13537305,
-                    "url": "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/signalfeed-v2.0.0-windows-x64.zip",
-                    "sha256": "0659ce367f50b521b3195172256909dd88cb5fef53db12f0a81585fb7f6afc94"
-                }
-            },
-            "tagline": "Live markets, Hacker News, GitHub Trending, AI Papers & RSS",
-            "accentColor": "#0EA5E9"
-        },
-        {
-            "buildNumber": 2,
-            "id": "speclab",
-            "windowsExe": "speclab.exe",
-            "version": "2.0.0",
-            "category": "tech",
-            "androidPackage": "com.arccraft.speclab",
-            "name": "Arc Specs",
-            "updatedAt": "2026-12-12T09:56:42Z",
-            "releaseNotes": "ArcCraft v2.0 — Modern Craft UI, Nano Banana logos & previews, English + Arabic RTL, Windows Search indexing, TikTok news Reels, Arc Signal (Markets+Tech), Arc Specs live prices, Arc Atlas portals & offline packs, Arc Logic 2048/Chroma/Flow Pipes & Adaptive AI Arc Survivors.",
-            "downloads": {
-                "android": {
-                    "sizeBytes": 22680658,
-                    "url": "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/speclab-v2.0.0-android-arm64.apk",
-                    "sha256": "d9628b157226490cd15fb3b9977915ec127d572a259d00ebff95e2ec11439d92"
-                },
-                "androidArm64": {
-                    "sizeBytes": 22680658,
-                    "url": "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/speclab-v2.0.0-android-arm64.apk",
-                    "sha256": "d9628b157226490cd15fb3b9977915ec127d572a259d00ebff95e2ec11439d92"
-                },
-                "windows": {
-                    "sizeBytes": 12905247,
-                    "url": "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/speclab-v2.0.0-windows-x64.zip",
-                    "sha256": "5c2223397aaddd4b90f8df290be7901485bf18c7190c8ddb957b3256b022fe6e"
-                }
-            },
-            "tagline": "Real-time synced device comparator, live prices & rankings",
-            "accentColor": "#F59E0B"
-        },
-        {
-            "buildNumber": 8,
-            "id": "wikirabbit",
-            "windowsExe": "wikirabbit.exe",
-            "version": "5.1.0",
-            "category": "learning",
-            "androidPackage": "com.arccraft.wikirabbit",
-            "name": "Arc Atlas",
-            "updatedAt": "2026-12-15T22:39:06Z",
-            "releaseNotes": "Arc Atlas v5.1 — Guided Visual Story Sequence & Phone-First Craft Rework: Clean 5-stage learning flow (1. 20-Second Big Idea -> 2. Connected Numbered Steps 01/02/03 with Inline Paired Visuals, 2-second takeaway callouts & 'Understood' mastery ticks -> 3. 25fps Interactive Labs & Visuals -> 4. Flip Recall Cards & Timeline -> 5. 5-Step Mastery Path & Next Topics), live reading progress track + Quick-Jump Sequence Rail, thumb-friendly full-size mobile mode tabs (no shrunk text), decluttered 3-action mobile hero bar + Study & Reading Tools bottom sheet, 25fps Portal Gun Warp orb in the mobile top bar, and a 2-column Knowledge Portals grid on phones.",
-            "downloads": {
-                "android": {
-                    "sizeBytes": 25377822,
-                    "url": "https://github.com/barry762vf/arccraft-releases/releases/download/v5.1.0/wikirabbit-v5.1.0-android-arm64.apk",
-                    "sha256": "2e6a03acedc89f10a2c0f05ca6135fc5916318022f0904cbc0616896b4cb8553"
-                },
-                "androidArm64": {
-                    "sizeBytes": 25377822,
-                    "url": "https://github.com/barry762vf/arccraft-releases/releases/download/v5.1.0/wikirabbit-v5.1.0-android-arm64.apk",
-                    "sha256": "2e6a03acedc89f10a2c0f05ca6135fc5916318022f0904cbc0616896b4cb8553"
-                },
-                "windows": {
-                    "sizeBytes": 14585923,
-                    "url": "https://github.com/barry762vf/arccraft-releases/releases/download/v5.1.0/wikirabbit-v5.1.0-windows-x64.zip",
-                    "sha256": "a52cea3e906598eccf283e8cb00cf9639d39bc7da6b1e8bb69d744210487768f"
-                }
-            },
-            "tagline": "Multi-source visual learning, Picked For You feed, 8 portals & offline packs",
-            "accentColor": "#8B5CF6"
-        },
-        {
-            "buildNumber": 2,
-            "id": "logicgrid",
-            "windowsExe": "logicgrid.exe",
-            "version": "2.0.0",
-            "category": "games",
-            "androidPackage": "com.arccraft.logicgrid",
-            "name": "Arc Logic",
-            "updatedAt": "2026-12-12T09:58:33Z",
-            "releaseNotes": "ArcCraft v2.0 — Modern Craft UI, Nano Banana logos & previews, English + Arabic RTL, Windows Search indexing, TikTok news Reels, Arc Signal (Markets+Tech), Arc Specs live prices, Arc Atlas portals & offline packs, Arc Logic 2048/Chroma/Flow Pipes & Adaptive AI Arc Survivors.",
-            "downloads": {
-                "android": {
-                    "sizeBytes": 21364078,
-                    "url": "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/logicgrid-v2.0.0-android-arm64.apk",
-                    "sha256": "6a01d53ea12d91ca4041a521416fc93d73f7326da23af69363e59853bde618eb"
-                },
-                "androidArm64": {
-                    "sizeBytes": 21364078,
-                    "url": "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/logicgrid-v2.0.0-android-arm64.apk",
-                    "sha256": "6a01d53ea12d91ca4041a521416fc93d73f7326da23af69363e59853bde618eb"
-                },
-                "windows": {
-                    "sizeBytes": 12393160,
-                    "url": "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/logicgrid-v2.0.0-windows-x64.zip",
-                    "sha256": "e08b6eaad10196ead448832eca481bf604a4b75f147276fcfb17b8506a6051a2"
-                }
-            },
-            "tagline": "5 tactile brain games with animated flows & visual guides",
-            "accentColor": "#EC4899"
-        },
-        {
-            "buildNumber": 2,
-            "id": "pocketsurvivors",
-            "windowsExe": "pocketsurvivors.exe",
-            "version": "2.0.0",
-            "category": "games",
-            "androidPackage": "com.arccraft.pocketsurvivors",
-            "name": "Arc Survivors",
-            "updatedAt": "2026-12-12T09:59:24Z",
-            "releaseNotes": "ArcCraft v2.0 — Modern Craft UI, Nano Banana logos & previews, English + Arabic RTL, Windows Search indexing, TikTok news Reels, Arc Signal (Markets+Tech), Arc Specs live prices, Arc Atlas portals & offline packs, Arc Logic 2048/Chroma/Flow Pipes & Adaptive AI Arc Survivors.",
-            "downloads": {
-                "android": {
-                    "sizeBytes": 21201362,
-                    "url": "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/pocketsurvivors-v2.0.0-android-arm64.apk",
-                    "sha256": "1b4303cd920f355a17b605e5598062731660069603864d3b997a196c64e5f9e6"
-                },
-                "androidArm64": {
-                    "sizeBytes": 21201362,
-                    "url": "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/pocketsurvivors-v2.0.0-android-arm64.apk",
-                    "sha256": "1b4303cd920f355a17b605e5598062731660069603864d3b997a196c64e5f9e6"
-                },
-                "windows": {
-                    "sizeBytes": 12333004,
-                    "url": "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/pocketsurvivors-v2.0.0-windows-x64.zip",
-                    "sha256": "dfa07aac30c504d282f8cef80fa3a663bec1e8e590057d37fc91a0eda21f9bb2"
-                }
-            },
-            "tagline": "60fps sci-fi roguelite with bosses & adaptive Nemesis AI",
-            "accentColor": "#E11D48"
-        },
-        {
-            "buildNumber": 5,
-            "id": "arcsound",
-            "windowsExe": "arcsound.exe",
-            "version": "3.2.0",
-            "category": "music",
-            "androidPackage": "com.arccraft.arcsound",
-            "name": "Arc Sound",
-            "updatedAt": "2026-12-17T05:04:40Z",
-            "releaseNotes": "Arc Sound v3.2.0 — Faster Instant Playback (zero-buffer LocalAudioProxy, manifest & dual-key YouTube ID caching, next-2 track prefetching, overlapped stop/resolve), Lightweight 60fps Engine (parallel startup hydration, ValueNotifier position isolation eliminating rebuild storms, cached Wrapped/On Repeat analytics), True 4-Tier Spotify Audio Quality (Low 48k HE-AAC / Normal 70-96k / High 128k AAC / Very High Max Studio) with live quality switching, Compact Compressed Offline Downloads (~1.2-1.5 MB/song HE-AAC + batch playlist download & Free Space), Full Spotify Algorithms & Phone UI (Taste Engine with persisted skip penalties, On Repeat, Daily Mix 1 & 2, Time-of-Day Vibe Mix, Song Radio, Auto-Radio, Fisher-Yates Shuffle, drag-reorderable Queue, Recent Searches & 360px LTR/RTL polish).",
-            "downloads": {
-                "android": {
-                    "url": "https://github.com/barry762vf/arccraft-releases/releases/download/v3.2.0/arcsound-v3.2.0-android-arm64.apk",
-                    "sha256": "0c803bdb1c835e305f9e2185bb3d4431738fc5f68632ceb5206cdb958b5a0961",
-                    "sizeBytes": 25398856
-                },
-                "androidArm64": {
-                    "url": "https://github.com/barry762vf/arccraft-releases/releases/download/v3.2.0/arcsound-v3.2.0-android-arm64.apk",
-                    "sha256": "0c803bdb1c835e305f9e2185bb3d4431738fc5f68632ceb5206cdb958b5a0961",
-                    "sizeBytes": 25398856
-                },
-                "windows": {
-                    "url": "https://github.com/barry762vf/arccraft-releases/releases/download/v3.2.0/arcsound-v3.2.0-windows-x64.zip",
-                    "sha256": "1ff42a1230ebbe0e096353bfcf8f005d1e090e921da2e162766992838b5bfdfd",
-                    "sizeBytes": 14715684
-                }
-            },
-            "tagline": "Ad-free music streaming, synced lyrics, taste profile & Year-End Wrapped",
-            "accentColor": "#1ED760"
-        }
-    ],
-    "releaseTag": "v3.2.0"
+    "updatedAt":  "2026-12-17T06:46:20Z",
+    "schemaVersion":  2,
+    "apps":  [
+                 {
+                     "buildNumber":  4,
+                     "id":  "arccraft_hub",
+                     "windowsExe":  "arccraft_hub.exe",
+                     "version":  "3.1.0",
+                     "category":  "hub",
+                     "androidPackage":  "com.arccraft.hub",
+                     "name":  "Arc Hub",
+                     "updatedAt":  "2026-12-17T06:44:13Z",
+                     "releaseNotes":  "ArcCraft Suite v3.1.0 — Fixed Arc Sound Audio Playback (verified iOS-client HTTP 206 audio/mp4 extraction + built-in LocalAudioProxy + Android music AudioContext + working M4A offline downloads), Complete 360px Phone-Size Layout Overhaul across Arc Sound \u0026 Arc Hub (zero overflows on every tab), Interactive Artist Discography Sheets, Editable Playlists \u0026 Custom Favorite Artists.",
+                     "downloads":  {
+                                       "android":  {
+                                                       "sizeBytes":  24472449,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v3.1.0/arccraft_hub-v3.1.0-android-arm64.apk",
+                                                       "sha256":  "aba144d03c1f25dd25d012cad4f3158da38dc4a6c6e46f8ecb3a3595e519bba0"
+                                                   },
+                                       "androidArm64":  {
+                                                            "sizeBytes":  24472449,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v3.1.0/arccraft_hub-v3.1.0-android-arm64.apk",
+                                                            "sha256":  "aba144d03c1f25dd25d012cad4f3158da38dc4a6c6e46f8ecb3a3595e519bba0"
+                                                        },
+                                       "windows":  {
+                                                       "sizeBytes":  13973395,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v3.1.0/arccraft_hub-v3.1.0-windows-x64.zip",
+                                                       "sha256":  "6a69a492236f0ffd657f3ece93f97ed9bd6d5b09c68055d938f04eba839382d1"
+                                                   }
+                                   },
+                     "tagline":  "Install, launch \u0026 update the entire 8-app ArcCraft studio suite",
+                     "accentColor":  "#10B981"
+                 },
+                 {
+                     "buildNumber":  2,
+                     "id":  "pulsewire",
+                     "windowsExe":  "pulsewire.exe",
+                     "version":  "2.0.0",
+                     "category":  "news",
+                     "androidPackage":  "com.arccraft.pulsewire",
+                     "name":  "Arc Pulse",
+                     "updatedAt":  "2026-12-12T09:54:11Z",
+                     "releaseNotes":  "ArcCraft v2.0 — Modern Craft UI, Nano Banana logos \u0026 previews, English + Arabic RTL, Windows Search indexing, TikTok news Reels, Arc Signal (Markets+Tech), Arc Specs live prices, Arc Atlas portals \u0026 offline packs, Arc Logic 2048/Chroma/Flow Pipes \u0026 Adaptive AI Arc Survivors.",
+                     "downloads":  {
+                                       "android":  {
+                                                       "sizeBytes":  23689099,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/pulsewire-v2.0.0-android-arm64.apk",
+                                                       "sha256":  "e61a2b2d4f3e93cd68cb0dea2ea91bed3b9193b0c63e4914e47f267dbb59ca01"
+                                                   },
+                                       "androidArm64":  {
+                                                            "sizeBytes":  23689099,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/pulsewire-v2.0.0-android-arm64.apk",
+                                                            "sha256":  "e61a2b2d4f3e93cd68cb0dea2ea91bed3b9193b0c63e4914e47f267dbb59ca01"
+                                                        },
+                                       "windows":  {
+                                                       "sizeBytes":  13310730,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/pulsewire-v2.0.0-windows-x64.zip",
+                                                       "sha256":  "5c25fab0ac3aa2e99e6443db27b6e31691243ab0a16629f732f9592865ed80cb"
+                                                   }
+                                   },
+                     "tagline":  "Visual real-time news magazine, Reels briefs \u0026 deep interests",
+                     "accentColor":  "#F43F5E"
+                 },
+                 {
+                     "buildNumber":  2,
+                     "id":  "signalfeed",
+                     "windowsExe":  "signalfeed.exe",
+                     "version":  "2.0.0",
+                     "category":  "tech",
+                     "androidPackage":  "com.arccraft.signalfeed",
+                     "name":  "Arc Signal",
+                     "updatedAt":  "2026-12-12T09:55:42Z",
+                     "releaseNotes":  "ArcCraft v2.0 — Modern Craft UI, Nano Banana logos \u0026 previews, English + Arabic RTL, Windows Search indexing, TikTok news Reels, Arc Signal (Markets+Tech), Arc Specs live prices, Arc Atlas portals \u0026 offline packs, Arc Logic 2048/Chroma/Flow Pipes \u0026 Adaptive AI Arc Survivors.",
+                     "downloads":  {
+                                       "android":  {
+                                                       "sizeBytes":  23997969,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/signalfeed-v2.0.0-android-arm64.apk",
+                                                       "sha256":  "a2d2c1d1fd020c341942246ce61f2238e74e1a8db272d986384885d5fdafc9b5"
+                                                   },
+                                       "androidArm64":  {
+                                                            "sizeBytes":  23997969,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/signalfeed-v2.0.0-android-arm64.apk",
+                                                            "sha256":  "a2d2c1d1fd020c341942246ce61f2238e74e1a8db272d986384885d5fdafc9b5"
+                                                        },
+                                       "windows":  {
+                                                       "sizeBytes":  13537305,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/signalfeed-v2.0.0-windows-x64.zip",
+                                                       "sha256":  "0659ce367f50b521b3195172256909dd88cb5fef53db12f0a81585fb7f6afc94"
+                                                   }
+                                   },
+                     "tagline":  "Live markets, Hacker News, GitHub Trending, AI Papers \u0026 RSS",
+                     "accentColor":  "#0EA5E9"
+                 },
+                 {
+                     "buildNumber":  2,
+                     "id":  "speclab",
+                     "windowsExe":  "speclab.exe",
+                     "version":  "2.0.0",
+                     "category":  "tech",
+                     "androidPackage":  "com.arccraft.speclab",
+                     "name":  "Arc Specs",
+                     "updatedAt":  "2026-12-12T09:56:42Z",
+                     "releaseNotes":  "ArcCraft v2.0 — Modern Craft UI, Nano Banana logos \u0026 previews, English + Arabic RTL, Windows Search indexing, TikTok news Reels, Arc Signal (Markets+Tech), Arc Specs live prices, Arc Atlas portals \u0026 offline packs, Arc Logic 2048/Chroma/Flow Pipes \u0026 Adaptive AI Arc Survivors.",
+                     "downloads":  {
+                                       "android":  {
+                                                       "sizeBytes":  22680658,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/speclab-v2.0.0-android-arm64.apk",
+                                                       "sha256":  "d9628b157226490cd15fb3b9977915ec127d572a259d00ebff95e2ec11439d92"
+                                                   },
+                                       "androidArm64":  {
+                                                            "sizeBytes":  22680658,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/speclab-v2.0.0-android-arm64.apk",
+                                                            "sha256":  "d9628b157226490cd15fb3b9977915ec127d572a259d00ebff95e2ec11439d92"
+                                                        },
+                                       "windows":  {
+                                                       "sizeBytes":  12905247,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/speclab-v2.0.0-windows-x64.zip",
+                                                       "sha256":  "5c2223397aaddd4b90f8df290be7901485bf18c7190c8ddb957b3256b022fe6e"
+                                                   }
+                                   },
+                     "tagline":  "Real-time synced device comparator, live prices \u0026 rankings",
+                     "accentColor":  "#F59E0B"
+                 },
+                 {
+                     "buildNumber":  8,
+                     "id":  "wikirabbit",
+                     "windowsExe":  "wikirabbit.exe",
+                     "version":  "5.1.0",
+                     "category":  "learning",
+                     "androidPackage":  "com.arccraft.wikirabbit",
+                     "name":  "Arc Atlas",
+                     "updatedAt":  "2026-12-15T22:39:06Z",
+                     "releaseNotes":  "Arc Atlas v5.1 — Guided Visual Story Sequence \u0026 Phone-First Craft Rework: Clean 5-stage learning flow (1. 20-Second Big Idea -\u003e 2. Connected Numbered Steps 01/02/03 with Inline Paired Visuals, 2-second takeaway callouts \u0026 \u0027Understood\u0027 mastery ticks -\u003e 3. 25fps Interactive Labs \u0026 Visuals -\u003e 4. Flip Recall Cards \u0026 Timeline -\u003e 5. 5-Step Mastery Path \u0026 Next Topics), live reading progress track + Quick-Jump Sequence Rail, thumb-friendly full-size mobile mode tabs (no shrunk text), decluttered 3-action mobile hero bar + Study \u0026 Reading Tools bottom sheet, 25fps Portal Gun Warp orb in the mobile top bar, and a 2-column Knowledge Portals grid on phones.",
+                     "downloads":  {
+                                       "android":  {
+                                                       "sizeBytes":  25377822,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v5.1.0/wikirabbit-v5.1.0-android-arm64.apk",
+                                                       "sha256":  "2e6a03acedc89f10a2c0f05ca6135fc5916318022f0904cbc0616896b4cb8553"
+                                                   },
+                                       "androidArm64":  {
+                                                            "sizeBytes":  25377822,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v5.1.0/wikirabbit-v5.1.0-android-arm64.apk",
+                                                            "sha256":  "2e6a03acedc89f10a2c0f05ca6135fc5916318022f0904cbc0616896b4cb8553"
+                                                        },
+                                       "windows":  {
+                                                       "sizeBytes":  14585923,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v5.1.0/wikirabbit-v5.1.0-windows-x64.zip",
+                                                       "sha256":  "a52cea3e906598eccf283e8cb00cf9639d39bc7da6b1e8bb69d744210487768f"
+                                                   }
+                                   },
+                     "tagline":  "Multi-source visual learning, Picked For You feed, 8 portals \u0026 offline packs",
+                     "accentColor":  "#8B5CF6"
+                 },
+                 {
+                     "buildNumber":  2,
+                     "id":  "logicgrid",
+                     "windowsExe":  "logicgrid.exe",
+                     "version":  "2.0.0",
+                     "category":  "games",
+                     "androidPackage":  "com.arccraft.logicgrid",
+                     "name":  "Arc Logic",
+                     "updatedAt":  "2026-12-12T09:58:33Z",
+                     "releaseNotes":  "ArcCraft v2.0 — Modern Craft UI, Nano Banana logos \u0026 previews, English + Arabic RTL, Windows Search indexing, TikTok news Reels, Arc Signal (Markets+Tech), Arc Specs live prices, Arc Atlas portals \u0026 offline packs, Arc Logic 2048/Chroma/Flow Pipes \u0026 Adaptive AI Arc Survivors.",
+                     "downloads":  {
+                                       "android":  {
+                                                       "sizeBytes":  21364078,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/logicgrid-v2.0.0-android-arm64.apk",
+                                                       "sha256":  "6a01d53ea12d91ca4041a521416fc93d73f7326da23af69363e59853bde618eb"
+                                                   },
+                                       "androidArm64":  {
+                                                            "sizeBytes":  21364078,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/logicgrid-v2.0.0-android-arm64.apk",
+                                                            "sha256":  "6a01d53ea12d91ca4041a521416fc93d73f7326da23af69363e59853bde618eb"
+                                                        },
+                                       "windows":  {
+                                                       "sizeBytes":  12393160,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/logicgrid-v2.0.0-windows-x64.zip",
+                                                       "sha256":  "e08b6eaad10196ead448832eca481bf604a4b75f147276fcfb17b8506a6051a2"
+                                                   }
+                                   },
+                     "tagline":  "5 tactile brain games with animated flows \u0026 visual guides",
+                     "accentColor":  "#EC4899"
+                 },
+                 {
+                     "buildNumber":  2,
+                     "id":  "pocketsurvivors",
+                     "windowsExe":  "pocketsurvivors.exe",
+                     "version":  "2.0.0",
+                     "category":  "games",
+                     "androidPackage":  "com.arccraft.pocketsurvivors",
+                     "name":  "Arc Survivors",
+                     "updatedAt":  "2026-12-12T09:59:24Z",
+                     "releaseNotes":  "ArcCraft v2.0 — Modern Craft UI, Nano Banana logos \u0026 previews, English + Arabic RTL, Windows Search indexing, TikTok news Reels, Arc Signal (Markets+Tech), Arc Specs live prices, Arc Atlas portals \u0026 offline packs, Arc Logic 2048/Chroma/Flow Pipes \u0026 Adaptive AI Arc Survivors.",
+                     "downloads":  {
+                                       "android":  {
+                                                       "sizeBytes":  21201362,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/pocketsurvivors-v2.0.0-android-arm64.apk",
+                                                       "sha256":  "1b4303cd920f355a17b605e5598062731660069603864d3b997a196c64e5f9e6"
+                                                   },
+                                       "androidArm64":  {
+                                                            "sizeBytes":  21201362,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/pocketsurvivors-v2.0.0-android-arm64.apk",
+                                                            "sha256":  "1b4303cd920f355a17b605e5598062731660069603864d3b997a196c64e5f9e6"
+                                                        },
+                                       "windows":  {
+                                                       "sizeBytes":  12333004,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v2.0.0/pocketsurvivors-v2.0.0-windows-x64.zip",
+                                                       "sha256":  "dfa07aac30c504d282f8cef80fa3a663bec1e8e590057d37fc91a0eda21f9bb2"
+                                                   }
+                                   },
+                     "tagline":  "60fps sci-fi roguelite with bosses \u0026 adaptive Nemesis AI",
+                     "accentColor":  "#E11D48"
+                 },
+                 {
+                     "buildNumber":  4,
+                     "id":  "arcsound",
+                     "windowsExe":  "arcsound.exe",
+                     "version":  "3.1.0",
+                     "category":  "music",
+                     "androidPackage":  "com.arccraft.arcsound",
+                     "name":  "Arc Sound",
+                     "updatedAt":  "2026-12-17T06:46:19Z",
+                     "releaseNotes":  "ArcCraft Suite v3.1.0 — Fixed Arc Sound Audio Playback (verified iOS-client HTTP 206 audio/mp4 extraction + built-in LocalAudioProxy + Android music AudioContext + working M4A offline downloads), Complete 360px Phone-Size Layout Overhaul across Arc Sound \u0026 Arc Hub (zero overflows on every tab), Interactive Artist Discography Sheets, Editable Playlists \u0026 Custom Favorite Artists.",
+                     "downloads":  {
+                                       "android":  {
+                                                       "sizeBytes":  25591660,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v3.1.0/arcsound-v3.1.0-android-arm64.apk",
+                                                       "sha256":  "545f287818764e1a05deebb5076332049b8d67ac9c12062a9e9089d300ad76ee"
+                                                   },
+                                       "androidArm64":  {
+                                                            "sizeBytes":  25591660,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v3.1.0/arcsound-v3.1.0-android-arm64.apk",
+                                                            "sha256":  "545f287818764e1a05deebb5076332049b8d67ac9c12062a9e9089d300ad76ee"
+                                                        },
+                                       "windows":  {
+                                                       "sizeBytes":  14295014,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v3.1.0/arcsound-v3.1.0-windows-x64.zip",
+                                                       "sha256":  "378f20f6ebddd5a302325e4141f690b67de2421f0a9f5fecabb79a22e241882d"
+                                                   }
+                                   },
+                     "tagline":  "Ad-free music streaming, synced lyrics, taste profile \u0026 Year-End Wrapped",
+                     "accentColor":  "#1ED760"
+                 }
+             ],
+    "releaseTag":  "v3.1.0"
 }
