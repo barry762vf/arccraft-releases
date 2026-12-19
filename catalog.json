@@ -1,5 +1,5 @@
 {
-    "updatedAt":  "2026-12-19T08:56:12Z",
+    "updatedAt":  "2026-12-19T10:58:59Z",
     "schemaVersion":  2,
     "apps":  [
                  {
@@ -213,35 +213,35 @@
                      "accentColor":  "#E11D48"
                  },
                  {
-                     "buildNumber":  9,
+                     "buildNumber":  10,
                      "id":  "arcsound",
                      "windowsExe":  "arcsound.exe",
-                     "version":  "5.0.0",
+                     "version":  "5.0.1",
                      "category":  "music",
                      "androidPackage":  "com.arccraft.arcsound",
                      "name":  "Onda",
-                     "updatedAt":  "2026-12-19T08:56:12Z",
-                     "releaseNotes":  "Onda v5.0.0 (major rebrand from Arc Sound!) — Brand-new Nano Banana wave logo \u0026 8 genre photos, 160 kbps True Opus HD audio + genre-aware Auto-EQ / 3D Spatial Stage / Studio Dynamics Lift, native Story Video Lyrics Studio (up to 25s MP4 export with rotating blended Onda watermark \u0026 direct IG/WA/TikTok/Save share), multi-artist picker \u0026 full Spotify+YT Music Artist Pages (albums, bio, fans also like), scroll-down Now Playing lyrics preview, unique Wave Radio tab, unified Spotify Library, persistent Profile Hub with Patch Notes \u0026 Auto-Update, and December-only 20-day Wrapped rules!",
+                     "updatedAt":  "2026-12-19T10:58:59Z",
+                     "releaseNotes":  "Onda v5.0.1 — Spotify-style Listening Stats (no friends), clean top bar with native Material Sidebar Drawer, editable profile photo \u0026 orange monogram avatar, TikTok-style swipeable Lyrics Feed tab, 1xN all-genres Search + Holy Quran reciter player, Spotify importer moved to Library, real global play counts, real HD artist portraits everywhere, playback \u0026 crash fixes (universal AAC-LC + guarded AudioFX), and Play Protect safety fix (removed REQUEST_INSTALL_PACKAGES, strict HTTPS network security config, updates via Arc Hub).",
                      "downloads":  {
                                        "android":  {
-                                                       "sizeBytes":  27246668,
-                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v5.0.0/arcsound-v5.0.0-android-arm64.apk",
-                                                       "sha256":  "2bd95694edd0b1ac254c0618600e2008105a87df02f5eee8b18357ea3de6946c"
+                                                       "sizeBytes":  27312544,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v5.0.1/arcsound-v5.0.1-android-arm64.apk",
+                                                       "sha256":  "197c9a4c31c8c9ea3f5ab1426362f7bdcc44f788b9c4aab025c8d51fd0efa78a"
                                                    },
                                        "androidArm64":  {
-                                                            "sizeBytes":  27246668,
-                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v5.0.0/arcsound-v5.0.0-android-arm64.apk",
-                                                            "sha256":  "2bd95694edd0b1ac254c0618600e2008105a87df02f5eee8b18357ea3de6946c"
+                                                            "sizeBytes":  27312544,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v5.0.1/arcsound-v5.0.1-android-arm64.apk",
+                                                            "sha256":  "197c9a4c31c8c9ea3f5ab1426362f7bdcc44f788b9c4aab025c8d51fd0efa78a"
                                                         },
                                        "windows":  {
-                                                       "sizeBytes":  15477477,
-                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v5.0.0/arcsound-v5.0.0-windows-x64.zip",
-                                                       "sha256":  "cb99a2031262d7fe6256199e48c4246fea83440e685124fac5a0c87f1d52263d"
+                                                       "sizeBytes":  15541570,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v5.0.1/arcsound-v5.0.1-windows-x64.zip",
+                                                       "sha256":  "f9ec6f34463ab4e628b45880a1c8a02838f4f8ec7a1d52ccae5c3bf22f930c06"
                                                    }
                                    },
-                     "tagline":  "HD 160k Opus music, Auto-EQ, Story Video lyrics, multi-artist pages \u0026 Wave Radio",
+                     "tagline":  "Universal AAC-LC audio, Auto-EQ, Listening Stats, Lyrics Feed, Holy Quran \u0026 Story Video",
                      "accentColor":  "#1ED760"
                  }
              ],
-    "releaseTag":  "v5.0.0"
+    "releaseTag":  "v5.0.1"
 }
