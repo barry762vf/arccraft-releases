@@ -1,5 +1,5 @@
 {
-    "updatedAt":  "2026-12-19T07:31:36Z",
+    "updatedAt":  "2026-12-19T07:38:36Z",
     "schemaVersion":  2,
     "apps":  [
                  {
@@ -213,35 +213,35 @@
                      "accentColor":  "#E11D48"
                  },
                  {
-                     "buildNumber":  7,
+                     "buildNumber":  8,
                      "id":  "arcsound",
                      "windowsExe":  "arcsound.exe",
-                     "version":  "4.0.1",
+                     "version":  "4.1.0",
                      "category":  "music",
                      "androidPackage":  "com.arccraft.arcsound",
                      "name":  "Arc Sound",
-                     "updatedAt":  "2026-12-19T07:31:36Z",
-                     "releaseNotes":  "Arc Sound v4.0.1 — Fixed song playback \u0026 offline download 403 errors with PO-token-free IOS_PRODUCER + VISIONOS HLS audio engine, unthrottled 2.3 MB/s 512 KB ranged proxy streaming \u0026 downloads, and Android MediaPlayer playback stability fix.",
+                     "updatedAt":  "2026-12-19T07:38:36Z",
+                     "releaseNotes":  "Arc Sound v4.1.0 — Full Liquid Glass UI \u0026 Smooth Animations Overhaul + Bug Fixes: breathing dynamic album-color ambient backdrop, frosted BackdropFilter mini-player \u0026 bottom sheets, live animated equalizer bars, tactile spring-scale press animations, staggered entrance transitions, 60fps ValueNotifier seek bars (zero full-page rebuilds), crossfade race fix, Android 13+ notification icon \u0026 permission fix, multi-query YT Music Home charts, and live track download progress rings.",
                      "downloads":  {
                                        "android":  {
-                                                       "sizeBytes":  25839504,
-                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v4.0.1/arcsound-v4.0.1-android-arm64.apk",
-                                                       "sha256":  "041ee553facad57d7f868817a23d6add85f7131edf648fa99b9770baf8927348"
+                                                       "sizeBytes":  25905040,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v4.1.0/arcsound-v4.1.0-android-arm64.apk",
+                                                       "sha256":  "c0ff3150bda20637fe8694ca0c967f581db83f4fe7458e6183c27d69a61b11eb"
                                                    },
                                        "androidArm64":  {
-                                                            "sizeBytes":  25839504,
-                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v4.0.1/arcsound-v4.0.1-android-arm64.apk",
-                                                            "sha256":  "041ee553facad57d7f868817a23d6add85f7131edf648fa99b9770baf8927348"
+                                                            "sizeBytes":  25905040,
+                                                            "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v4.1.0/arcsound-v4.1.0-android-arm64.apk",
+                                                            "sha256":  "c0ff3150bda20637fe8694ca0c967f581db83f4fe7458e6183c27d69a61b11eb"
                                                         },
                                        "windows":  {
-                                                       "sizeBytes":  14262280,
-                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v4.0.1/arcsound-v4.0.1-windows-x64.zip",
-                                                       "sha256":  "53993c7eb26ccb27175df5c2c5511857a008b91556968e88e498afc670984fac"
+                                                       "sizeBytes":  14277438,
+                                                       "url":  "https://github.com/barry762vf/arccraft-releases/releases/download/v4.1.0/arcsound-v4.1.0-windows-x64.zip",
+                                                       "sha256":  "731e10720d6df440a4e56219fed24a5d798e148694611d80d9764640b6112042"
                                                    }
                                    },
                      "tagline":  "Ad-free music streaming, synced lyrics, taste profile \u0026 Year-End Wrapped",
                      "accentColor":  "#1ED760"
                  }
              ],
-    "releaseTag":  "v4.0.1"
+    "releaseTag":  "v4.1.0"
 }
